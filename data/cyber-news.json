@@ -6,6 +6,12 @@
     "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
   },
   {
+    "date": "2026-11-28T10:32:49-05:00",
+    "source": "BleepingComputer",
+    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+  },
+  {
     "date": "2026-11-27T22:06:11+05:30",
     "source": "The Hacker News",
     "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "New Boston Scientific data breach exposes personal, medical info",
     "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
-  },
-  {
-    "date": "2026-11-27T12:06:13-05:00",
-    "source": "BleepingComputer",
-    "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-    "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
   },
   {
     "date": "2026-11-21T00:36:39+00:00",
