@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
   },
   {
+    "date": "2026-11-30T18:16:29-05:00",
+    "source": "BleepingComputer",
+    "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+  },
+  {
     "date": "2026-11-30T16:26:26-05:00",
     "source": "BleepingComputer",
     "title": "Turnitin confirms student data exposed in education platform breach",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "German drugstore dm discloses Bazaarvoice customer data breach",
     "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
-  },
-  {
-    "date": "2026-11-30T11:20:14-05:00",
-    "source": "BleepingComputer",
-    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
   },
   {
     "date": "2026-11-21T00:36:39+00:00",
