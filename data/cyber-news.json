@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-30T17:53:02+05:30",
+    "source": "The Hacker News",
+    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+    "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
+  },
+  {
     "date": "2026-11-30T17:34:14+05:30",
     "source": "The Hacker News",
     "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
@@ -12,10 +18,10 @@
     "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"
   },
   {
-    "date": "2026-11-30T14:21:11+05:30",
-    "source": "The Hacker News",
-    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-    "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+    "date": "2026-11-30T08:08:08-05:00",
+    "source": "BleepingComputer",
+    "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/"
   },
   {
     "date": "2026-11-30T07:39:54-05:00",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Com group leader gets 14.5 years for blackmailing young girls",
     "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"
-  },
-  {
-    "date": "2026-11-30T05:10:14-05:00",
-    "source": "BleepingComputer",
-    "title": "RuneScape dev discloses breach, warns players to change passwords",
-    "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
   },
   {
     "date": "2026-11-21T00:36:39+00:00",
