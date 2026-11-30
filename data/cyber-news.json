@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-30T22:08:52+05:30",
+    "source": "The Hacker News",
+    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+    "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+  },
+  {
     "date": "2026-11-30T21:32:56+05:30",
     "source": "The Hacker News",
     "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
     "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
-  },
-  {
-    "date": "2026-11-30T17:53:02+05:30",
-    "source": "The Hacker News",
-    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-    "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
   },
   {
     "date": "2026-11-30T11:20:14-05:00",
