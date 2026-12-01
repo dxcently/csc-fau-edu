@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-01T10:40:24+05:30",
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+  },
+  {
     "date": "2026-12-01T07:59:47+05:30",
     "source": "The Hacker News",
     "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
     "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
-  },
-  {
-    "date": "2026-11-30T22:08:52+05:30",
-    "source": "The Hacker News",
-    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-    "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
   },
   {
     "date": "2026-11-30T18:16:29-05:00",
