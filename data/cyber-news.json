@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-01T07:59:47+05:30",
+    "source": "The Hacker News",
+    "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+    "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
+  },
+  {
     "date": "2026-11-30T23:23:41+05:30",
     "source": "The Hacker News",
     "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
     "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
-  },
-  {
-    "date": "2026-11-30T21:32:56+05:30",
-    "source": "The Hacker News",
-    "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-    "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
   },
   {
     "date": "2026-11-30T18:16:29-05:00",
