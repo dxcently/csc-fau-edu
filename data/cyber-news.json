@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
   },
   {
+    "date": "2026-12-01T10:01:11-05:00",
+    "source": "BleepingComputer",
+    "title": "Why the Service Desk Must Rethink Identity Verification",
+    "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/"
+  },
+  {
     "date": "2026-12-01T09:18:36-05:00",
     "source": "BleepingComputer",
     "title": "Japan's largest power company JERA hacked, operations unaffected",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "CISA orders federal agencies to patch HFS servers by Thursday",
     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
-  },
-  {
-    "date": "2026-12-01T06:56:28-05:00",
-    "source": "BleepingComputer",
-    "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"
   },
   {
     "date": "2026-11-21T00:36:39+00:00",
