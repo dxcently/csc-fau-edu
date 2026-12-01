@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
   },
   {
+    "date": "2026-12-01T16:59:05-05:00",
+    "source": "BleepingComputer",
+    "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+    "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
+  },
+  {
     "date": "2026-12-01T15:35:25-05:00",
     "source": "BleepingComputer",
     "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "UK probes suspected AI-powered cyberattack on pensions department",
     "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
-  },
-  {
-    "date": "2026-12-01T13:07:57-05:00",
-    "source": "BleepingComputer",
-    "title": "Canada says AI-driven attack breached its export permit system",
-    "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
   },
   {
     "date": "2026-11-21T00:36:39+00:00",
