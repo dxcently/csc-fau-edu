@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-01T22:20:26+05:30",
+    "source": "The Hacker News",
+    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+    "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+  },
+  {
     "date": "2026-12-01T22:01:45+05:30",
     "source": "The Hacker News",
     "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
     "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
-  },
-  {
-    "date": "2026-12-01T18:06:27+05:30",
-    "source": "The Hacker News",
-    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
   },
   {
     "date": "2026-12-01T11:10:33-05:00",
