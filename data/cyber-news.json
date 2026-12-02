@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html"
   },
   {
+    "date": "2026-12-02T15:17:48+00:00",
+    "source": "Krebs on Security",
+    "title": "Lawmakers Probe Data Security at ID Verification Firms",
+    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+  },
+  {
     "date": "2026-12-02T08:05:42-05:00",
     "source": "BleepingComputer",
     "title": "WhatsApp blocks logins on iPhones running older iOS versions",
@@ -46,11 +52,5 @@
     "source": "Krebs on Security",
     "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
     "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
-  },
-  {
-    "date": "2026-11-11T18:06:01+00:00",
-    "source": "Krebs on Security",
-    "title": "Who Runs the Ransomware Group Qilin?",
-    "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/"
   }
 ]
