@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-02T19:00:23+05:30",
+    "source": "The Hacker News",
+    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+    "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+  },
+  {
     "date": "2026-12-02T17:00:00+05:30",
     "source": "The Hacker News",
     "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
     "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
-  },
-  {
-    "date": "2026-12-02T11:52:12+05:30",
-    "source": "The Hacker News",
-    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-    "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
   },
   {
     "date": "2026-12-02T08:05:42-05:00",
