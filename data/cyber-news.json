@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
   },
   {
+    "date": "2026-12-02T16:06:22-05:00",
+    "source": "BleepingComputer",
+    "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+  },
+  {
     "date": "2026-12-02T15:57:23-05:00",
     "source": "BleepingComputer",
     "title": "New TZRat Android malware silently livestreams victims’ screens",
@@ -34,12 +40,6 @@
     "source": "BleepingComputer",
     "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
     "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
-  },
-  {
-    "date": "2026-12-02T14:28:48-05:00",
-    "source": "BleepingComputer",
-    "title": "Foxconn confirms security breach after hackers demand $15 million",
-    "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
   },
   {
     "date": "2026-11-21T00:36:39+00:00",
