@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-02T11:52:12+05:30",
+    "source": "The Hacker News",
+    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+    "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+  },
+  {
     "date": "2026-12-01T22:20:26+05:30",
     "source": "The Hacker News",
     "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
     "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
-  },
-  {
-    "date": "2026-12-01T21:10:23+05:30",
-    "source": "The Hacker News",
-    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
   },
   {
     "date": "2026-12-01T16:59:05-05:00",
