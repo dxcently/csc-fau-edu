@@ -1,52 +1,11 @@
 +++
-title = "Start Here"
-# linkTitle is what LINKS to this page call it — the home card, the sidebar,
-# the breadcrumb. The page's own heading stays "Start Here".
-linkTitle = "Roadmap"
-weight = 10
-description = "Start here! What the club is, what it offers, and the roadmap from knowing nothing to competing."
-icon = "fa-solid fa-door-open"
+title = "Roadmap"
+weight = -1
+description = "The road from knowing nothing to competing: the shared core, then blue team or red team."
+icon = "fa-solid fa-route"
+# The roadmap lived at /start/ before it moved under Learn.
+aliases = ["/start/"]
 +++
-
----
-
-Welcome to the FAU Cybersecurity Club Wiki! This is where you find quick
-information about the club, current events, and the guides that get you from "I
-don't know anything" to actually doing the work.
-
-We strongly encourage an open environment of learning, so _NEVER_ be afraid to
-ask questions. It is ok if you don't know something — remember that we are all
-learning. And the best way to learn is to fail!
-
-![The GIF didn't load lol](https://github.com/dxcently/FAU-CSC-WIKI/blob/main/assets/error_220.gif?raw=true)
-
-_It is hard to write a simple definition of something as varied as hacking, but
-I think what these activities have in common is playfulness, cleverness, and
-exploration. Thus, hacking means exploring the limits of what is possible, in a
-spirit of playful cleverness. Activities that display playful cleverness have
-"hack value."_
-
-_-- Richard Stallman_
-
----
-
-## What the Club Does and Provides
-
-- Weekly demos and lessons on things related to cyber security and hacking.
-- Hackathons and competitions. We are often joining in competition and it is
-  _HIGHLY_ recommended to attend even if you aren't participating because they
-  will be the best way to learn.
-- Real hands-on experience with hacking.
-- Networking opportunities with real cyber security professionals.
-- It'll look good on the resume.
-
----
-
-The rest of this page is the **roadmap** — an honest map of the road from
-knowing nothing to competing. It is the thing to read once, properly, before
-you go picking sections at random.
-
----
 
 You are probably here because you want to get into cybersecurity but you are not
 quite sure where to start, or you came to a meeting, heard words like "lateral
@@ -71,7 +30,7 @@ your first.
 
 {{< mermaid >}}
 flowchart TD
-    A([Start Here]) --> VM
+    A([Start]) --> VM
 
     subgraph VM["1 · Virtual Machine"]
       direction LR
@@ -288,5 +247,3 @@ end of this map and the start of the actual fun.
 
 Every stage above is a section in [Learn](/learn/). Go straight there when you
 know what you are looking for.
-
-{{< topic-cards for="/learn" >}}
