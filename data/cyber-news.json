@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-02T17:00:00+05:30",
+    "source": "The Hacker News",
+    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+    "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html"
+  },
+  {
     "date": "2026-12-02T14:56:17+05:30",
     "source": "The Hacker News",
     "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
@@ -12,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
   },
   {
+    "date": "2026-12-02T06:31:04-05:00",
+    "source": "BleepingComputer",
+    "title": "HPE warns of hardcoded credentials in Networking COP platform",
+    "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/"
+  },
+  {
     "date": "2026-12-02T05:16:28-05:00",
     "source": "BleepingComputer",
     "title": "FBI warns of scammers impersonating European venture capitalists",
@@ -22,18 +34,6 @@
     "source": "BleepingComputer",
     "title": "Google upgrades Android security and scam protection features",
     "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/"
-  },
-  {
-    "date": "2026-12-01T22:20:26+05:30",
-    "source": "The Hacker News",
-    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-    "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
-  },
-  {
-    "date": "2026-12-01T16:59:05-05:00",
-    "source": "BleepingComputer",
-    "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-    "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
   },
   {
     "date": "2026-11-21T00:36:39+00:00",
