@@ -7,10 +7,40 @@ description = "New to the club? What to do first, where everything lives, and ho
 icon = "fa-solid fa-seedling"
 +++
 
-You do not need to know anything to join. You need to show up. Everything
-below is in the order a new member does it.
+Welcome to the FAU Cybersecurity Club Wiki! This is where you find quick
+information about the club, current events, and the guides that get you from "I
+don't know anything" to actually doing the work.
+
+We strongly encourage an open environment of learning, so _NEVER_ be afraid to
+ask questions. It is ok if you don't know something — remember that we are all
+learning. And the best way to learn is to fail!
+
+![The GIF didn't load lol](https://github.com/dxcently/FAU-CSC-WIKI/blob/main/assets/error_220.gif?raw=true)
+
+_It is hard to write a simple definition of something as varied as hacking, but
+I think what these activities have in common is playfulness, cleverness, and
+exploration. Thus, hacking means exploring the limits of what is possible, in a
+spirit of playful cleverness. Activities that display playful cleverness have
+"hack value."_
+
+_-- Richard Stallman_
+
+---
+
+## What the Club Does and Provides
+
+- Weekly demos and lessons on things related to cyber security and hacking.
+- Hackathons and competitions. We are often joining in competition and it is
+  _HIGHLY_ recommended to attend even if you aren't participating because they
+  will be the best way to learn.
+- Real hands-on experience with hacking.
+- Networking opportunities with real cyber security professionals.
+- It'll look good on the resume.
 
 ## Your first week
+
+You do not need to know anything to join. You need to show up. Everything
+below is in the order a new member does it.
 
 1. **Come to a meeting.** The club meets Tuesdays and Thursdays, 5–7 PM, in
    CM 22 on the Boca Raton campus. The [home page](/) has this week's
@@ -20,7 +50,7 @@ below is in the order a new member does it.
 3. **Make a club account.** You need one for the practice range, the club
    code repos and the VPN. Reading this wiki needs no account.
    [Sign up here](/new/join/).
-4. **Read the roadmap.** [Start Here](/start/) is the honest map from
+4. **Read the [roadmap](/learn/roadmap/).** It is the honest map from
    knowing nothing to competing. Read it once, all the way through.
 5. **Pick one thing and do it.** A first [CTF](/compete/ctf/), a
    [Learn](/learn/) section, or a box in the [Club Lab](/lab/). Ask in Discord

@@ -11,7 +11,7 @@ why learn the code? It is a fair question and it deserves a straight answer.
 The answer is that the fundamentals got more valuable, not less. You cannot
 direct work you do not understand, and you cannot verify it either. That is
 not encouragement — it is the specific, mechanical reason the rest of
-Everything on the [roadmap](/start/) still matters.
+Everything on the [roadmap](/learn/roadmap/) still matters.
 
 This page is the conceptual map. It leans on two people worth following:
 **Andrej Karpathy**, who teaches how these models are built, and **Matt
