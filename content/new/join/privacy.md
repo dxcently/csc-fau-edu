@@ -4,6 +4,8 @@ weight = 10
 description = "What the club keeps when you sign up, why, who sees it, and how to have it deleted."
 icon = "fa-solid fa-user-shield"
 hidden = true
+# Lived at /join/privacy/ before; the sign-up form links there.
+aliases = ["/join/privacy/"]
 +++
 
 This is the privacy notice for the club's sign-up. It covers the club accounts only. It is short on purpose. Read all of it before you sign up.
@@ -28,7 +30,7 @@ Officers also get alerts in a private Discord channel for some sign-in events: a
 ## Why
 
 - Username, display name and email identify your account and let officers contact you.
-- The email domain tells an officer whether you signed up with a school address.
+- The email domain tells an officer whether you signed up with a school address. An FAU (`@fau.edu`) address is approved automatically once you confirm it; the club keeps a note in your account that it was approved this way.
 - Sign-in records and sign-in alerts help officers find abuse and fix problems.
 - The Discord user ID ties your Discord account to your club account, for signing in and for the Member role.
 

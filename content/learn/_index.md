@@ -6,7 +6,7 @@ icon = "fa-solid fa-graduation-cap"
 +++
 
 The roadmap that explains **how these fit together and what order to take them
-in** lives on [New?](/start/) — read that first if you have not.
+in** lives on the [Roadmap](/start/) — read that first if you have not.
 
 This page is the index. Every section below is one stage of that road, and each
 one is a place you can drop into directly once you know what you are looking

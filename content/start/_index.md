@@ -2,7 +2,7 @@
 title = "Start Here"
 # linkTitle is what LINKS to this page call it — the home card, the sidebar,
 # the breadcrumb. The page's own heading stays "Start Here".
-linkTitle = "New?"
+linkTitle = "Roadmap"
 weight = 10
 description = "Start here! What the club is, what it offers, and the roadmap from knowing nothing to competing."
 icon = "fa-solid fa-door-open"
