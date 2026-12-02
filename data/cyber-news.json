@@ -24,22 +24,22 @@
     "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
   },
   {
+    "date": "2026-12-02T14:30:57-05:00",
+    "source": "BleepingComputer",
+    "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
+  },
+  {
+    "date": "2026-12-02T14:28:48-05:00",
+    "source": "BleepingComputer",
+    "title": "Foxconn confirms security breach after hackers demand $15 million",
+    "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+  },
+  {
     "date": "2026-12-02T12:18:56-05:00",
     "source": "BleepingComputer",
     "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
     "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/"
-  },
-  {
-    "date": "2026-12-02T11:06:23-05:00",
-    "source": "BleepingComputer",
-    "title": "pCloud confirms hackers accessed encrypted password vaults",
-    "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/"
-  },
-  {
-    "date": "2026-12-02T08:05:42-05:00",
-    "source": "BleepingComputer",
-    "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-    "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
   },
   {
     "date": "2026-11-21T00:36:39+00:00",
