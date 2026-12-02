@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-02T21:00:43+05:30",
+    "source": "The Hacker News",
+    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+    "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+  },
+  {
     "date": "2026-12-02T20:27:04+05:30",
     "source": "The Hacker News",
     "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
     "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
-  },
-  {
-    "date": "2026-12-02T17:00:00+05:30",
-    "source": "The Hacker News",
-    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-    "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
