@@ -6,6 +6,12 @@
     "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
   },
   {
+    "date": "2026-12-03T02:25:58-05:00",
+    "source": "BleepingComputer",
+    "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
+  },
+  {
     "date": "2026-12-02T21:00:43+05:30",
     "source": "The Hacker News",
     "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
     "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
-  },
-  {
-    "date": "2026-12-02T15:57:23-05:00",
-    "source": "BleepingComputer",
-    "title": "New TZRat Android malware silently livestreams victims’ screens",
-    "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
