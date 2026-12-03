@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-03T11:14:47+05:30",
+    "source": "The Hacker News",
+    "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+    "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
+  },
+  {
     "date": "2026-12-02T21:00:43+05:30",
     "source": "The Hacker News",
     "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
     "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
-  },
-  {
-    "date": "2026-12-02T19:00:23+05:30",
-    "source": "The Hacker News",
-    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-    "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
   },
   {
     "date": "2026-12-02T17:32:39-05:00",
