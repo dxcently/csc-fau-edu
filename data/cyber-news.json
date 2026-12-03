@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
   },
   {
+    "date": "2026-12-03T16:39:06-05:00",
+    "source": "BleepingComputer",
+    "title": "American Bar Association battles AI-powered cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+  },
+  {
     "date": "2026-12-03T16:04:26-05:00",
     "source": "BleepingComputer",
     "title": "Critical vBulletin flaw lets attackers run commands without logging in",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
     "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
-  },
-  {
-    "date": "2026-12-03T10:01:11-05:00",
-    "source": "BleepingComputer",
-    "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-    "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
