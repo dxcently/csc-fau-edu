@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
   },
   {
+    "date": "2026-12-03T14:21:39-05:00",
+    "source": "BleepingComputer",
+    "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+  },
+  {
     "date": "2026-12-03T10:01:11-05:00",
     "source": "BleepingComputer",
     "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
     "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
-  },
-  {
-    "date": "2026-12-03T08:30:00-05:00",
-    "source": "BleepingComputer",
-    "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-    "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
