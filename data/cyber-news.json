@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-03T12:33:36+05:30",
+    "source": "The Hacker News",
+    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+    "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+  },
+  {
+    "date": "2026-12-03T12:14:42+05:30",
+    "source": "The Hacker News",
+    "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+    "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+  },
+  {
     "date": "2026-12-03T11:14:47+05:30",
     "source": "The Hacker News",
     "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
@@ -10,18 +22,6 @@
     "source": "BleepingComputer",
     "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
-  },
-  {
-    "date": "2026-12-02T21:00:43+05:30",
-    "source": "The Hacker News",
-    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-    "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
-  },
-  {
-    "date": "2026-12-02T20:27:04+05:30",
-    "source": "The Hacker News",
-    "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-    "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
   },
   {
     "date": "2026-12-02T17:32:39-05:00",
