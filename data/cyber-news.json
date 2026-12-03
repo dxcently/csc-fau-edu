@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
   },
   {
+    "date": "2026-12-03T16:04:26-05:00",
+    "source": "BleepingComputer",
+    "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+  },
+  {
     "date": "2026-12-03T14:21:39-05:00",
     "source": "BleepingComputer",
     "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
     "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/"
-  },
-  {
-    "date": "2026-12-03T09:14:17-05:00",
-    "source": "BleepingComputer",
-    "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-    "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
