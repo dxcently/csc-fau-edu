@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-03T17:33:32+05:30",
+    "source": "The Hacker News",
+    "title": "Patches Take Weeks, Here's What to Do Until Then",
+    "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
+  },
+  {
     "date": "2026-12-03T15:03:45+05:30",
     "source": "The Hacker News",
     "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
     "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
-  },
-  {
-    "date": "2026-12-03T12:33:36+05:30",
-    "source": "The Hacker News",
-    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-    "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
   },
   {
     "date": "2026-12-03T06:33:14-05:00",
