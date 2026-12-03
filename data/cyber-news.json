@@ -1,21 +1,21 @@
 [
   {
+    "date": "2026-12-03T15:03:45+05:30",
+    "source": "The Hacker News",
+    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+    "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+  },
+  {
+    "date": "2026-12-03T14:26:46+05:30",
+    "source": "The Hacker News",
+    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+  },
+  {
     "date": "2026-12-03T12:33:36+05:30",
     "source": "The Hacker News",
     "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
     "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
-  },
-  {
-    "date": "2026-12-03T12:14:42+05:30",
-    "source": "The Hacker News",
-    "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-    "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
-  },
-  {
-    "date": "2026-12-03T11:14:47+05:30",
-    "source": "The Hacker News",
-    "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-    "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
   },
   {
     "date": "2026-12-03T04:08:34-05:00",
