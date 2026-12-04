@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-04T12:56:58+05:30",
+    "source": "The Hacker News",
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+  },
+  {
     "date": "2026-12-04T12:38:57+05:30",
     "source": "The Hacker News",
     "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
@@ -16,12 +22,6 @@
     "source": "BleepingComputer",
     "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
     "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
-  },
-  {
-    "date": "2026-12-03T23:53:43+05:30",
-    "source": "The Hacker News",
-    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-    "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
   },
   {
     "date": "2026-12-03T20:08:48-05:00",
