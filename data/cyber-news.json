@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
   },
   {
+    "date": "2026-12-04T14:18:19-05:00",
+    "source": "BleepingComputer",
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+  },
+  {
     "date": "2026-12-04T13:09:49-05:00",
     "source": "BleepingComputer",
     "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
     "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/"
-  },
-  {
-    "date": "2026-12-04T09:15:23-05:00",
-    "source": "BleepingComputer",
-    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
