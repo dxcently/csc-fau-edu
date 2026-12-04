@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-04T17:32:04+05:30",
+    "source": "The Hacker News",
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+  },
+  {
     "date": "2026-12-04T17:06:14+05:30",
     "source": "The Hacker News",
     "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
     "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
-  },
-  {
-    "date": "2026-12-04T15:26:39+05:30",
-    "source": "The Hacker News",
-    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-    "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
   },
   {
     "date": "2026-12-04T05:50:25-05:00",
