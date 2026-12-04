@@ -12,6 +12,12 @@
     "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
   },
   {
+    "date": "2026-12-04T02:37:14-05:00",
+    "source": "BleepingComputer",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+  },
+  {
     "date": "2026-12-03T23:53:43+05:30",
     "source": "The Hacker News",
     "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
     "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
-  },
-  {
-    "date": "2026-12-03T16:39:06-05:00",
-    "source": "BleepingComputer",
-    "title": "American Bar Association battles AI-powered cyberattack",
-    "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
