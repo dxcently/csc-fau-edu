@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
   },
   {
+    "date": "2026-12-04T13:09:49-05:00",
+    "source": "BleepingComputer",
+    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+    "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+  },
+  {
     "date": "2026-12-04T10:00:10-05:00",
     "source": "BleepingComputer",
     "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
     "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
-  },
-  {
-    "date": "2026-12-04T08:05:24-05:00",
-    "source": "BleepingComputer",
-    "title": "OpenEMR healthcare software bugs exploited for credential theft",
-    "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
