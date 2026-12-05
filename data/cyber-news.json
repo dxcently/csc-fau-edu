@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-05T23:42:30+05:30",
+    "source": "The Hacker News",
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+  },
+  {
     "date": "2026-12-05T22:58:53+05:30",
     "source": "The Hacker News",
     "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
     "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
-  },
-  {
-    "date": "2026-12-05T16:46:48+05:30",
-    "source": "The Hacker News",
-    "title": "The State of Cybersecurity in the Age of AI",
-    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
   },
   {
     "date": "2026-12-05T10:05:15-05:00",
