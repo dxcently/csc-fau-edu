@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-05T11:21:09+05:30",
+    "source": "The Hacker News",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+  },
+  {
     "date": "2026-12-04T21:46:11+05:30",
     "source": "The Hacker News",
     "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
     "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
-  },
-  {
-    "date": "2026-12-04T17:06:14+05:30",
-    "source": "The Hacker News",
-    "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-    "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
   },
   {
     "date": "2026-12-04T16:56:42-05:00",
