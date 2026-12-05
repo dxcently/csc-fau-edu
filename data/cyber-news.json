@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
   },
   {
+    "date": "2026-12-05T09:10:19-05:00",
+    "source": "BleepingComputer",
+    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+    "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+  },
+  {
     "date": "2026-12-04T16:56:42-05:00",
     "source": "BleepingComputer",
     "title": "G.SKILL website hacked to distribute malware in software downloads",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
-  },
-  {
-    "date": "2026-12-04T13:09:49-05:00",
-    "source": "BleepingComputer",
-    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-    "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
