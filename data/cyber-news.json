@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-06T10:13:25-05:00",
+    "source": "BleepingComputer",
+    "title": "Monash IVF data breach exposes fertility, patient data",
+    "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+  },
+  {
     "date": "2026-12-05T23:42:30+05:30",
     "source": "The Hacker News",
     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
     "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-  },
-  {
-    "date": "2026-12-05T10:05:15-05:00",
-    "source": "BleepingComputer",
-    "title": "GL.iNet admits using reverse shells on routers during breach response",
-    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
