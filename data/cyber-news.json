@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-06T16:01:30-05:00",
+    "source": "BleepingComputer",
+    "title": "Liberty Mutual investigates data breach after hackers email customers",
+    "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+  },
+  {
     "date": "2026-12-06T13:36:49-05:00",
     "source": "BleepingComputer",
     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
@@ -10,12 +16,6 @@
     "source": "BleepingComputer",
     "title": "FBI urges automated defenses against AI-powered cyberattacks",
     "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
-  },
-  {
-    "date": "2026-12-06T10:13:25-05:00",
-    "source": "BleepingComputer",
-    "title": "Monash IVF data breach exposes fertility, patient data",
-    "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
   },
   {
     "date": "2026-12-05T23:42:30+05:30",
