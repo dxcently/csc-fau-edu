@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-06T13:36:49-05:00",
+    "source": "BleepingComputer",
+    "title": "Principal Financial Group cyberattack forces systems offline",
+    "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+  },
+  {
     "date": "2026-12-06T12:23:14-05:00",
     "source": "BleepingComputer",
     "title": "FBI urges automated defenses against AI-powered cyberattacks",
@@ -28,12 +34,6 @@
     "source": "The Hacker News",
     "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
     "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
-  },
-  {
-    "date": "2026-12-05T15:33:30-05:00",
-    "source": "BleepingComputer",
-    "title": "Mixpanel discloses new security breach impacting customers",
-    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
