@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-06T12:23:14-05:00",
+    "source": "BleepingComputer",
+    "title": "FBI urges automated defenses against AI-powered cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+  },
+  {
     "date": "2026-12-06T10:13:25-05:00",
     "source": "BleepingComputer",
     "title": "Monash IVF data breach exposes fertility, patient data",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Mixpanel discloses new security breach impacting customers",
     "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
-  },
-  {
-    "date": "2026-12-05T14:29:11-05:00",
-    "source": "BleepingComputer",
-    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
