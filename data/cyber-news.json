@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
   },
   {
+    "date": "2026-12-07T09:51:42-05:00",
+    "source": "BleepingComputer",
+    "title": "DoorDash hack allegedly exposed 274 million email addresses",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+  },
+  {
     "date": "2026-12-07T07:21:42-05:00",
     "source": "BleepingComputer",
     "title": "TeamViewer urges customers to patch max severity RCE chain",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "NRG Energy discloses data breach exposing customer information",
     "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
-  },
-  {
-    "date": "2026-12-07T04:34:17-05:00",
-    "source": "BleepingComputer",
-    "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
