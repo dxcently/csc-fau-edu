@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
   },
   {
+    "date": "2026-12-07T07:21:42-05:00",
+    "source": "BleepingComputer",
+    "title": "TeamViewer urges customers to patch max severity RCE chain",
+    "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+  },
+  {
     "date": "2026-12-07T06:18:27-05:00",
     "source": "BleepingComputer",
     "title": "NRG Energy discloses data breach exposing customer information",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
-  },
-  {
-    "date": "2026-12-07T03:30:41-05:00",
-    "source": "BleepingComputer",
-    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
