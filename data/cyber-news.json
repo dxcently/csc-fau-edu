@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-07T11:46:21+05:30",
+    "source": "The Hacker News",
+    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+  },
+  {
+    "date": "2026-12-07T11:12:14+05:30",
+    "source": "The Hacker News",
+    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+    "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+  },
+  {
     "date": "2026-12-06T16:27:55-05:00",
     "source": "BleepingComputer",
     "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -22,18 +34,6 @@
     "source": "The Hacker News",
     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
-  },
-  {
-    "date": "2026-12-05T22:58:53+05:30",
-    "source": "The Hacker News",
-    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
-  },
-  {
-    "date": "2026-12-05T16:47:01+05:30",
-    "source": "The Hacker News",
-    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-    "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
