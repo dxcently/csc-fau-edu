@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-07T23:20:04+05:30",
+    "source": "The Hacker News",
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+  },
+  {
     "date": "2026-12-07T21:42:42+05:30",
     "source": "The Hacker News",
     "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
@@ -12,10 +18,10 @@
     "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
   },
   {
-    "date": "2026-12-07T18:26:26+05:30",
-    "source": "The Hacker News",
-    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+    "date": "2026-12-07T13:25:28-05:00",
+    "source": "BleepingComputer",
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
   },
   {
     "date": "2026-12-07T10:00:10-05:00",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "DoorDash hack allegedly exposed 274 million email addresses",
     "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
-  },
-  {
-    "date": "2026-12-07T07:21:42-05:00",
-    "source": "BleepingComputer",
-    "title": "TeamViewer urges customers to patch max severity RCE chain",
-    "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
