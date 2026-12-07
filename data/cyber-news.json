@@ -1,21 +1,27 @@
 [
   {
+    "date": "2026-12-07T19:14:30+05:30",
+    "source": "The Hacker News",
+    "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+    "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
+  },
+  {
+    "date": "2026-12-07T18:26:26+05:30",
+    "source": "The Hacker News",
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+  },
+  {
     "date": "2026-12-07T17:09:40+05:30",
     "source": "The Hacker News",
     "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
     "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
   },
   {
-    "date": "2026-12-07T13:58:10+05:30",
-    "source": "The Hacker News",
-    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-    "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
-  },
-  {
-    "date": "2026-12-07T11:46:21+05:30",
-    "source": "The Hacker News",
-    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-    "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+    "date": "2026-12-07T10:00:10-05:00",
+    "source": "BleepingComputer",
+    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+    "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
   },
   {
     "date": "2026-12-07T09:51:42-05:00",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "TeamViewer urges customers to patch max severity RCE chain",
     "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
-  },
-  {
-    "date": "2026-12-07T06:18:27-05:00",
-    "source": "BleepingComputer",
-    "title": "NRG Energy discloses data breach exposing customer information",
-    "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
