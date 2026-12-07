@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-07T21:42:42+05:30",
+    "source": "The Hacker News",
+    "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+    "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+  },
+  {
     "date": "2026-12-07T19:14:30+05:30",
     "source": "The Hacker News",
     "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
-  },
-  {
-    "date": "2026-12-07T17:09:40+05:30",
-    "source": "The Hacker News",
-    "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-    "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
   },
   {
     "date": "2026-12-07T10:00:10-05:00",
