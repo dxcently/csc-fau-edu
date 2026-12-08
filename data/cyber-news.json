@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-08T02:36:09-05:00",
+    "source": "BleepingComputer",
+    "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+  },
+  {
     "date": "2026-12-07T23:20:04+05:30",
     "source": "The Hacker News",
     "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
     "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
-  },
-  {
-    "date": "2026-12-07T17:15:18-05:00",
-    "source": "BleepingComputer",
-    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
