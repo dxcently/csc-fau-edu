@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-08T13:14:42+05:30",
+    "source": "The Hacker News",
+    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+    "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
+  },
+  {
+    "date": "2026-12-08T11:40:57+05:30",
+    "source": "The Hacker News",
+    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+  },
+  {
     "date": "2026-12-08T02:36:09-05:00",
     "source": "BleepingComputer",
     "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
@@ -12,22 +24,10 @@
     "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
   },
   {
-    "date": "2026-12-07T21:42:42+05:30",
-    "source": "The Hacker News",
-    "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-    "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
-  },
-  {
     "date": "2026-12-07T20:25:53-05:00",
     "source": "BleepingComputer",
     "title": "AARP takes systems offline over AI-related security concerns",
     "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
-  },
-  {
-    "date": "2026-12-07T19:14:30+05:30",
-    "source": "The Hacker News",
-    "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-    "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
   },
   {
     "date": "2026-12-07T17:32:02-05:00",
