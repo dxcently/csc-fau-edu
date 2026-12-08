@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
   },
   {
+    "date": "2026-12-08T17:56:57-05:00",
+    "source": "BleepingComputer",
+    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+  },
+  {
     "date": "2026-12-08T17:26:09-05:00",
     "source": "BleepingComputer",
     "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
     "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
-  },
-  {
-    "date": "2026-12-08T15:55:48-05:00",
-    "source": "BleepingComputer",
-    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-    "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
