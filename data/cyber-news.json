@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-08T14:18:17+05:30",
+    "source": "The Hacker News",
+    "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+    "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+  },
+  {
     "date": "2026-12-08T13:14:42+05:30",
     "source": "The Hacker News",
     "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
@@ -22,12 +28,6 @@
     "source": "BleepingComputer",
     "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
     "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
-  },
-  {
-    "date": "2026-12-07T23:20:04+05:30",
-    "source": "The Hacker News",
-    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
   },
   {
     "date": "2026-12-07T20:25:53-05:00",
