@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-09T10:22:38+05:30",
+    "source": "The Hacker News",
+    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
+  },
+  {
     "date": "2026-12-09T00:42:14+00:00",
     "source": "Krebs on Security",
     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -16,12 +22,6 @@
     "source": "The Hacker News",
     "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
     "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
-  },
-  {
-    "date": "2026-12-08T18:20:20+05:30",
-    "source": "The Hacker News",
-    "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-    "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
   },
   {
     "date": "2026-12-08T17:56:57-05:00",
