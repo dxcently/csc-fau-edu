@@ -87,59 +87,9 @@ a snapshot.
 
 ## The Big Picture
 
-This is how the pieces connect. Machines are named by their job, not their real names. The three numbered paths are colored: **blue** opens a club site, **orange** joins the VPN, **green** is your traffic once you are on the VPN.
+This is how the pieces connect. The three numbered paths are colored: **blue** opens a club site, **orange** joins the VPN, **green** is your traffic once you are on the VPN.
 
-{{< mermaid >}}
-flowchart LR
-    you(["Your laptop or phone"])
-
-    subgraph internet["The internet"]
-        cf["Cloudflare<br/>DNS + tunnel"]
-        relay["Tailscale relays<br/>(only if a direct path fails)"]
-        wiki["FAU web server<br/>this wiki"]
-    end
-
-    subgraph lab["Club lab network"]
-        router["Border router<br/>lets in HTTPS only"]
-
-        subgraph cluster["Proxmox cluster"]
-            subgraph edgevm["Edge VM (NixOS)"]
-                tunnel["Tunnel connector<br/>dials out to Cloudflare"]
-                caddy["Caddy<br/>HTTPS front door"]
-                hs["Headscale<br/>VPN control server"]
-                dns["Club DNS<br/>club names for VPN users"]
-                gw["VPN gateway<br/>route into the ranges"]
-            end
-            idp["Identity VM<br/>Authentik: your club account"]
-            svc["Services VM (NixOS)<br/>Gitea and officer tools"]
-            ranges["Practice ranges<br/>VMs you may attack"]
-            scorer["Scorers"]
-        end
-    end
-
-    you -->|"read the wiki"| wiki
-    you -->|"1 open a club site"| cf
-    cf ==>|"through the tunnel"| tunnel
-    tunnel --> caddy
-    caddy --> svc
-    caddy --> idp
-    caddy --> scorer
-    svc -.->|"who is this?"| idp
-
-    you -->|"2 join the VPN"| router
-    router --> caddy
-    caddy --> hs
-    hs -.->|"sign in"| idp
-
-    you <==>|"3 encrypted VPN tunnel"| gw
-    you -.-> relay -.-> gw
-    you -.->|"club names"| dns
-    gw --> ranges
-    ranges -.- scorer
-    linkStyle 1,2,3,4,7 stroke:#1E90FF,stroke-width:2px
-    linkStyle 8,9,10,11 stroke:#FF8C00,stroke-width:2px
-    linkStyle 12,13,14,15,16 stroke:#00B83A,stroke-width:2px
-{{< /mermaid >}}
+{{< infra-topology >}}
 
 ### Follow a request
 

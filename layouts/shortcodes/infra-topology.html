@@ -1,0 +1,9 @@
+{{- /* The club infrastructure topology (assets/images/infra-topology.svg), inlined so it
+       picks up the theme variant's colours (it styles itself with the Relearn CSS
+       variables). On narrow screens it scrolls sideways inside its own frame. */ -}}
+{{- with resources.Get "images/infra-topology.svg" -}}
+<figure class="infra-topology" style="margin:1.5rem 0;overflow-x:auto;-webkit-overflow-scrolling:touch">
+  <div style="min-width:760px">{{ .Content | safeHTML }}</div>
+  <figcaption style="font-size:.85em;opacity:.8">Machines are named by their job, not their real names. <a href="{{ .RelPermalink }}">Open the chart on its own</a>.</figcaption>
+</figure>
+{{- end -}}
