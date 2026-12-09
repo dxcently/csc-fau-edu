@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
   },
   {
+    "date": "2026-12-09T04:44:22-05:00",
+    "source": "BleepingComputer",
+    "title": "Microsoft fixes boot issues caused by recent Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
+  },
+  {
     "date": "2026-12-09T04:00:37-05:00",
     "source": "BleepingComputer",
     "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
@@ -34,12 +40,6 @@
     "source": "Krebs on Security",
     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
-  },
-  {
-    "date": "2026-12-08T17:56:57-05:00",
-    "source": "BleepingComputer",
-    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-    "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
