@@ -1,21 +1,21 @@
 [
   {
+    "date": "2026-12-09T20:24:01+05:30",
+    "source": "The Hacker News",
+    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+  },
+  {
+    "date": "2026-12-09T19:57:04+05:30",
+    "source": "The Hacker News",
+    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+    "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+  },
+  {
     "date": "2026-12-09T18:10:00+05:30",
     "source": "The Hacker News",
     "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
     "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
-  },
-  {
-    "date": "2026-12-09T17:00:00+05:30",
-    "source": "The Hacker News",
-    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-    "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html"
-  },
-  {
-    "date": "2026-12-09T16:56:24+05:30",
-    "source": "The Hacker News",
-    "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
   },
   {
     "date": "2026-12-09T10:52:58-05:00",
