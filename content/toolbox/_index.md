@@ -34,6 +34,8 @@ This section contains:
 - **[Cybersecurity Intern Training Resource Guide](<🛡️ Cybersecurity Intern Training R 2.md>)**
   — a difficulty-tiered roadmap of external resources, from Linux basics to
   advanced exploit development.
+- **[Lock In — Competition Prep Guide](/compete/prep-guide/)** — the upgraded
+  version: a two-week start, a leveled roadmap, and a prep track per competition.
 
 Everything about AI — what the models are, how agents work, which one to pick,
 and how to automate with them — lives in **[Learn → AI](/learn/ai/)**. It was
