@@ -148,7 +148,5 @@ learn something real from stage one.
 ---
 
 > [!info] How the Club Uses This
-> TBD. The club has not finalized what its actual range looks like, who
-> builds and maintains it, or how members get access to it. This page
-> explains the concepts so the eventual build makes sense the moment it
-> exists. Specifics get added here once they are decided.
+> See [Ranges](./ranges) for the ranges the club runs today, how members
+> reach them, and how to report a problem.

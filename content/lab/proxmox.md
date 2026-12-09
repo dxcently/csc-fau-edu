@@ -7,7 +7,7 @@ icon = "fa-solid fa-hard-drive"
 
 Proxmox VE is the hypervisor most homelab and club setups reach for when a
 laptop stops being enough. It is not the only option, but it is the one
-this page explains, because it is the one the lab is most likely to run on.
+this page explains, because it is the one the club lab runs on.
 
 ---
 
@@ -139,7 +139,6 @@ club lab over a personal one.
 ---
 
 > [!info] How the Club Uses This
-> TBD. The club has not finalized the lab's hardware, its exact network
-> layout, or who gets access and how. This page explains Proxmox as a
-> concept so that whatever the club settles on, you already understand the
-> pieces. Specifics get added here once they exist.
+> The club lab is a Proxmox cluster. See [Club Lab](/lab/) for what runs on
+> it and how members get access, and [Ranges](./ranges) for the ranges
+> themselves.
