@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
   },
   {
+    "date": "2026-12-09T15:11:08-05:00",
+    "source": "BleepingComputer",
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+  },
+  {
     "date": "2026-12-09T10:52:58-05:00",
     "source": "BleepingComputer",
     "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
     "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/"
-  },
-  {
-    "date": "2026-12-09T06:56:28-05:00",
-    "source": "BleepingComputer",
-    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
   },
   {
     "date": "2026-12-09T00:42:14+00:00",
