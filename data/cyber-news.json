@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-09T18:10:00+05:30",
+    "source": "The Hacker News",
+    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+    "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+  },
+  {
     "date": "2026-12-09T17:00:00+05:30",
     "source": "The Hacker News",
     "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
-  },
-  {
-    "date": "2026-12-09T16:37:42+05:30",
-    "source": "The Hacker News",
-    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
   },
   {
     "date": "2026-12-09T06:56:28-05:00",
