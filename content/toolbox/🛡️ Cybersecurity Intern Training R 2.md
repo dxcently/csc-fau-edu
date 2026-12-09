@@ -10,6 +10,9 @@ icon = "fa-solid fa-graduation-cap"
 > This guide was put together by **@shaamad**, the club's current president.
 > If it helped you, say so — and if something in it is out of date, tell them.
 
+> [!tip] Newer version
+> The upgraded, competition-focused version of this guide is [Lock In — Competition Prep Guide](/compete/prep-guide/).
+
 A curated, difficulty‑based roadmap for building Linux, Windows, cybersecurity,
 cloud, web, and competition skills.
 
