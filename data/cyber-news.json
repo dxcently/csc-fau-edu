@@ -20,8 +20,8 @@
   {
     "date": "2026-12-09T10:52:58-05:00",
     "source": "BleepingComputer",
-    "title": "IIS2Bleed Windows flaw lets hackers steal ASP.NET keys, achieve RCE",
-    "url": "https://www.bleepingcomputer.com/news/security/iis2bleed-windows-flaw-lets-hackers-steal-aspnet-keys-achieve-rce/"
+    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
   },
   {
     "date": "2026-12-09T10:01:11-05:00",
