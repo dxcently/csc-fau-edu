@@ -14,14 +14,12 @@ The club's own services. You need a club account for most of them. Each card say
 
 ## Connect to the VPN
 
-**Coming soon.** The VPN is not open to members yet. These steps are what it will look like.
+The VPN is open to every approved member. It reaches the member practice ranges and the club sites. The rest of your traffic goes the way it did before.
 
 1. Install Tailscale on your computer or phone. Tailscale is free client software.
-2. Open its settings and choose **Use a custom coordination server**. On some systems this is called "alternate server" or "login server".
-3. Enter `https://vpn.minerva-csc.club`.
-4. Sign in with your club account. The account must be approved first.
-5. Once connected, you reach the member ranges. You still need the range's own details from an officer.
+2. Point it at the club server, `https://vpn.minerva-csc.club`. The menu name differs per platform.
+3. Sign in with your club account. A pending account is refused.
 
-You only use this club VPN for the club ranges. The rest of your traffic goes the way it did before.
+Step-by-step for Windows, macOS, Linux, iOS and Android, plus troubleshooting: [Club VPN](/infra/vpn/).
 
 Having trouble? Ask in the [club Discord](http://discord.gg/2Yun8WAUuy).

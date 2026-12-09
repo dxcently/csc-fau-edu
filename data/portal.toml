@@ -17,11 +17,10 @@ icon  = "fa-solid fa-ranking-star"
 
 [[service]]
 title = "VPN"
-desc  = "A private connection to the member practice ranges. Setup steps are below."
+desc  = "A private connection to the member practice ranges and club sites. Tailscale, signed in with your club account."
 who   = "Members"
-status = "coming soon"
 icon  = "fa-solid fa-shield-halved"
-href  = "/portal/#connect-to-the-vpn"
+href  = "/infra/vpn/"
 
 [[service]]
 title = "Account"

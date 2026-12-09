@@ -1,0 +1,282 @@
+<svg id="infra-topology" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" role="img" aria-labelledby="topo-title topo-desc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <title id="topo-title">Club infrastructure topology</title>
+  <desc id="topo-desc">Your device reaches club websites through Cloudflare and a tunnel the club dials out to (blue), joins the VPN through the border router to Headscale (orange), and then reaches the practice ranges over an encrypted tunnel to the VPN gateway (green). Everything signs in through the identity VM.</desc>
+  <style>
+    #infra-topology { --t: var(--MAIN-TEXT-color, #cfd8dc); --bg: var(--MAIN-BG-color, #0b1210); --chip: var(--CODE-BLOCK-BG-color, #13201c); --strong: var(--MAIN-TITLES-TEXT-color, #ffffff); --edge: var(--MENU-BORDER-color, #2c3a36); --blue: #1E90FF; --orange: #F08A00; --green: #00A844; }
+    #infra-topology text { fill: var(--t); font-size: 13px; }
+    #infra-topology .h { fill: var(--strong); font-size: 15px; font-weight: 700; }
+    #infra-topology .zone-label { fill: var(--t); font-size: 12px; letter-spacing: 2px; opacity: .75; }
+    #infra-topology .sub { font-size: 11.5px; opacity: .8; }
+    #infra-topology .tag { font-size: 11.5px; font-weight: 700; }
+    #infra-topology .zone { fill: none; stroke: var(--t); stroke-opacity: .35; stroke-dasharray: 6 5; stroke-width: 1.5; }
+    #infra-topology .cluster { fill: var(--t); fill-opacity: .035; stroke: var(--t); stroke-opacity: .45; stroke-width: 1.5; }
+    #infra-topology .vm { fill: var(--bg); stroke: var(--t); stroke-opacity: .55; stroke-width: 1.5; }
+    #infra-topology .chip { fill: var(--chip); stroke: var(--t); stroke-opacity: .4; stroke-width: 1.2; }
+    #infra-topology .ico { fill: none; stroke: var(--strong); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    #infra-topology .ico-fill { fill: var(--strong); }
+    #infra-topology .ico-bg { fill: var(--chip); stroke: var(--strong); stroke-width: 1.8; stroke-linejoin: round; }
+    #infra-topology .p { fill: none; stroke-width: 2.6; stroke-linecap: round; }
+    #infra-topology .blue { stroke: var(--blue); }
+    #infra-topology .orange { stroke: var(--orange); }
+    #infra-topology .green { stroke: var(--green); }
+    #infra-topology .gray { stroke: var(--t); stroke-opacity: .55; }
+    #infra-topology .thick { stroke-width: 4.5; }
+    #infra-topology .dash { stroke-dasharray: 7 6; }
+    #infra-topology .dot { stroke-dasharray: 2 6; }
+    #infra-topology .badge circle { stroke: var(--bg); stroke-width: 3; }
+    #infra-topology .badge text { fill: #fff; font-size: 14px; font-weight: 700; }
+    #infra-topology .lbl-bg { fill: var(--bg); fill-opacity: .9; }
+  </style>
+  <defs>
+    <marker id="ah-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E90FF"/></marker>
+    <marker id="ah-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F08A00"/></marker>
+    <marker id="ah-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00A844"/></marker>
+    <marker id="ah-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a9a94"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="840" fill="var(--bg)"/>
+
+  <!-- ===================== zones ===================== -->
+  <rect class="zone" x="228" y="40" width="250" height="736" rx="18"/>
+  <text class="zone-label" x="248" y="66">THE INTERNET</text>
+
+  <rect class="zone" x="508" y="14" width="680" height="762" rx="18"/>
+  <text class="zone-label" x="528" y="40">CLUB LAB NETWORK</text>
+
+  <rect class="cluster" x="528" y="130" width="642" height="620" rx="14"/>
+  <!-- small rack icon next to the cluster label -->
+  <g transform="translate(546,144)">
+    <rect class="ico-bg" x="0" y="0" width="26" height="30" rx="3"/>
+    <line class="ico" x1="4" y1="10" x2="22" y2="10"/><line class="ico" x1="4" y1="20" x2="22" y2="20"/>
+    <circle class="ico-fill" cx="19" cy="5" r="1.6"/><circle class="ico-fill" cx="19" cy="15" r="1.6"/><circle class="ico-fill" cx="19" cy="25" r="1.6"/>
+  </g>
+  <text class="h" x="582" y="158">Proxmox cluster</text>
+  <text class="sub" x="582" y="174">physical servers, each running many VMs</text>
+
+  <!-- ===================== you ===================== -->
+  <g transform="translate(28,330)">
+    <rect class="ico-bg" x="18" y="0" width="120" height="78" rx="6"/>
+    <rect x="28" y="9" width="100" height="58" rx="2" fill="var(--blue)" fill-opacity=".18"/>
+    <path class="ico-bg" d="M4,84 L152,84 L160,96 L-4,96 Z"/>
+    <line class="ico" x1="62" y1="90" x2="94" y2="90"/>
+    <!-- phone -->
+    <rect class="ico-bg" x="150" y="34" width="26" height="46" rx="5"/>
+    <line class="ico" x1="159" y1="74" x2="167" y2="74"/>
+  </g>
+  <text class="h" x="60" y="452">You</text>
+  <text class="sub" x="34" y="470">your laptop or phone</text>
+
+  <!-- ===================== internet ===================== -->
+  <!-- Cloudflare -->
+  <g transform="translate(276,112)">
+    <path class="ico-bg" d="M38,88 L132,88 C156,88 166,70 158,54 C152,40 136,36 126,40 C120,18 98,8 78,14 C62,18 52,30 50,42 C36,38 20,46 18,62 C6,64 0,74 4,82 C8,88 16,88 38,88 Z"/>
+  </g>
+  <text class="h" x="318" y="178">Cloudflare</text>
+  <text class="sub" x="292" y="222">DNS + tunnel endpoint</text>
+
+  <!-- Tailscale relay -->
+  <g transform="translate(316,488)">
+    <circle class="ico-bg" cx="38" cy="30" r="28"/>
+    <path class="ico" d="M20,24 L50,24 M42,16 L50,24 L42,32"/>
+    <path class="ico" d="M56,38 L26,38 M34,30 L26,38 L34,46"/>
+  </g>
+  <text class="h" x="290" y="568">Tailscale relay</text>
+  <text class="sub" x="262" y="586">only if a direct path fails;</text>
+  <text class="sub" x="262" y="601">passes encrypted packets only</text>
+
+  <!-- FAU web server -->
+  <g transform="translate(330,642)">
+    <rect class="ico-bg" x="0" y="0" width="50" height="78" rx="5"/>
+    <line class="ico" x1="9" y1="16" x2="34" y2="16"/><line class="ico" x1="9" y1="30" x2="34" y2="30"/><line class="ico" x1="9" y1="44" x2="34" y2="44"/>
+    <circle class="ico-fill" cx="41" cy="16" r="2"/><circle class="ico-fill" cx="41" cy="30" r="2"/><circle class="ico-fill" cx="41" cy="44" r="2"/>
+  </g>
+  <text class="h" x="292" y="744">FAU web server</text>
+  <text class="sub" x="312" y="762">hosts this wiki</text>
+
+  <!-- ===================== border router ===================== -->
+  <g transform="translate(731,58)">
+    <line class="ico" x1="22" y1="0" x2="16" y2="-16"/><line class="ico" x1="96" y1="0" x2="102" y2="-16"/>
+    <rect class="ico-bg" x="0" y="0" width="118" height="34" rx="7"/>
+    <circle cx="20" cy="17" r="3.2" fill="var(--green)"/><circle cx="34" cy="17" r="3.2" fill="var(--green)"/><circle cx="48" cy="17" r="3.2" fill="var(--orange)"/>
+    <line class="ico" x1="66" y1="12" x2="104" y2="12"/><line class="ico" x1="66" y1="22" x2="104" y2="22"/>
+  </g>
+  <text class="h" x="862" y="72">Border router</text>
+  <text class="sub" x="862" y="90">forwards only HTTPS,</text>
+  <text class="sub" x="862" y="105">to the edge VM</text>
+
+  <!-- ===================== edge VM ===================== -->
+  <rect class="vm" x="548" y="190" width="330" height="386" rx="12"/>
+  <text class="h" x="566" y="214">Edge VM</text>
+  <text class="sub" x="642" y="214">NixOS</text>
+
+  <!-- tunnel connector -->
+  <rect class="chip" x="564" y="228" width="140" height="66" rx="8"/>
+  <g transform="translate(576,244)">
+    <path class="ico" d="M0,30 L0,14 A14,14 0 0 1 28,14 L28,30"/>
+    <line class="ico" x1="-4" y1="30" x2="32" y2="30"/>
+  </g>
+  <text x="614" y="257" class="tag">Tunnel</text>
+  <text x="614" y="273" class="sub">connector</text>
+  <text x="614" y="287" class="sub">dials out</text>
+
+  <!-- Caddy -->
+  <rect class="chip" x="718" y="228" width="146" height="66" rx="8"/>
+  <g transform="translate(730,242)">
+    <rect class="ico-bg" x="0" y="0" width="28" height="36" rx="3"/>
+    <circle class="ico-fill" cx="21" cy="19" r="2.2"/>
+  </g>
+  <text x="768" y="257" class="tag">Caddy</text>
+  <text x="768" y="273" class="sub">HTTPS proxy,</text>
+  <text x="768" y="287" class="sub">routes by name</text>
+
+  <!-- Headscale -->
+  <rect class="chip" x="718" y="318" width="146" height="66" rx="8"/>
+  <g transform="translate(730,332)">
+    <path class="ico-bg" d="M14,0 L28,6 L28,18 C28,28 20,34 14,37 C8,34 0,28 0,18 L0,6 Z"/>
+    <path class="ico" d="M8,18 L13,23 L21,13"/>
+  </g>
+  <text x="768" y="347" class="tag">Headscale</text>
+  <text x="768" y="363" class="sub">VPN control:</text>
+  <text x="768" y="377" class="sub">keys and rules</text>
+
+  <!-- Club DNS -->
+  <rect class="chip" x="564" y="318" width="140" height="66" rx="8"/>
+  <g transform="translate(576,334)">
+    <circle class="ico" cx="15" cy="15" r="14"/>
+    <ellipse class="ico" cx="15" cy="15" rx="6" ry="14"/>
+    <line class="ico" x1="1" y1="15" x2="29" y2="15"/>
+  </g>
+  <text x="614" y="347" class="tag">Club DNS</text>
+  <text x="614" y="363" class="sub">club names</text>
+  <text x="614" y="377" class="sub">for VPN users</text>
+
+  <!-- VPN gateway -->
+  <rect class="chip" x="564" y="430" width="300" height="76" rx="8"/>
+  <g transform="translate(580,446)">
+    <rect class="ico-bg" x="0" y="14" width="34" height="26" rx="4"/>
+    <path class="ico" d="M7,14 L7,8 A10,10 0 0 1 27,8 L27,14"/>
+    <circle class="ico-fill" cx="17" cy="27" r="3"/>
+  </g>
+  <text x="628" y="460" class="tag">VPN gateway</text>
+  <text x="628" y="476" class="sub">end of your encrypted tunnel;</text>
+  <text x="628" y="491" class="sub">routes you into the ranges</text>
+
+  <text class="sub" x="566" y="540">Only the VPN's own requests get</text>
+  <text class="sub" x="566" y="556">past Caddy from outside.</text>
+
+  <!-- ===================== identity / services / scorers ===================== -->
+  <rect class="vm" x="898" y="190" width="256" height="100" rx="12"/>
+  <g transform="translate(912,218)">
+    <circle class="ico" cx="16" cy="12" r="10"/>
+    <path class="ico" d="M0,50 C0,34 8,26 16,26 C24,26 32,34 32,50"/>
+    <circle class="ico" cx="38" cy="34" r="6"/><path class="ico" d="M44,34 L56,34 M52,34 L52,40"/>
+  </g>
+  <text class="h" x="980" y="222">Identity VM</text>
+  <text class="sub" x="980" y="242">Authentik: your one</text>
+  <text class="sub" x="980" y="258">club account and</text>
+  <text class="sub" x="980" y="274">sign-in for everything</text>
+
+  <rect class="vm" x="898" y="314" width="256" height="100" rx="12"/>
+  <g transform="translate(914,340)">
+    <circle class="ico" cx="10" cy="8" r="6"/><circle class="ico" cx="10" cy="46" r="6"/><circle class="ico" cx="38" cy="22" r="6"/>
+    <path class="ico" d="M10,14 L10,40 M10,30 C10,22 22,22 32,22"/>
+  </g>
+  <text class="h" x="980" y="346">Services VM</text>
+  <text class="sub" x="980" y="366">NixOS · Gitea (club</text>
+  <text class="sub" x="980" y="382">code) and officer</text>
+  <text class="sub" x="980" y="398">tools</text>
+
+  <rect class="vm" x="898" y="438" width="256" height="86" rx="12"/>
+  <g transform="translate(914,460)">
+    <rect class="ico-fill" x="0" y="26" width="9" height="20" rx="1"/>
+    <rect class="ico-fill" x="13" y="10" width="9" height="36" rx="1"/>
+    <rect class="ico-fill" x="26" y="18" width="9" height="28" rx="1"/>
+  </g>
+  <text class="h" x="980" y="470">Scorers</text>
+  <text class="sub" x="980" y="490">checks range services</text>
+  <text class="sub" x="980" y="506">keeps the scoreboard</text>
+
+  <!-- ===================== practice ranges ===================== -->
+  <rect class="vm" x="548" y="604" width="604" height="132" rx="12"/>
+  <text class="h" x="566" y="628">Practice ranges</text>
+  <text class="sub" x="566" y="646">isolated networks of VMs you may attack</text>
+  <!-- switch -->
+  <g transform="translate(812,676)">
+    <rect class="ico-bg" x="0" y="0" width="96" height="22" rx="4"/>
+    <rect class="ico-fill" x="10" y="8" width="8" height="6"/><rect class="ico-fill" x="24" y="8" width="8" height="6"/><rect class="ico-fill" x="38" y="8" width="8" height="6"/><rect class="ico-fill" x="52" y="8" width="8" height="6"/><rect class="ico-fill" x="66" y="8" width="8" height="6"/><rect class="ico-fill" x="80" y="8" width="8" height="6"/>
+  </g>
+  <!-- target machines -->
+  <g transform="translate(610,664)">
+    <rect class="ico-bg" x="0" y="0" width="40" height="28" rx="3"/>
+    <circle cx="20" cy="14" r="8" fill="none" stroke="#e5484d" stroke-width="1.8"/>
+    <circle cx="20" cy="14" r="2.5" fill="#e5484d"/>
+    <line class="ico" x1="14" y1="34" x2="26" y2="34"/>
+  </g>
+  <g transform="translate(690,664)">
+    <rect class="ico-bg" x="0" y="0" width="40" height="28" rx="3"/>
+    <circle cx="20" cy="14" r="8" fill="none" stroke="#e5484d" stroke-width="1.8"/>
+    <circle cx="20" cy="14" r="2.5" fill="#e5484d"/>
+    <line class="ico" x1="14" y1="34" x2="26" y2="34"/>
+  </g>
+  <g transform="translate(960,664)">
+    <rect class="ico-bg" x="0" y="0" width="40" height="28" rx="3"/>
+    <circle cx="20" cy="14" r="8" fill="none" stroke="#e5484d" stroke-width="1.8"/>
+    <circle cx="20" cy="14" r="2.5" fill="#e5484d"/>
+    <line class="ico" x1="14" y1="34" x2="26" y2="34"/>
+  </g>
+  <g transform="translate(1040,664)">
+    <rect class="ico-bg" x="0" y="0" width="40" height="28" rx="3"/>
+    <circle cx="20" cy="14" r="8" fill="none" stroke="#e5484d" stroke-width="1.8"/>
+    <circle cx="20" cy="14" r="2.5" fill="#e5484d"/>
+    <line class="ico" x1="14" y1="34" x2="26" y2="34"/>
+  </g>
+  <path class="p gray" stroke-width="1.6" d="M650,680 L812,687 M730,680 L812,687 M908,687 L960,680 M908,687 L1040,680" fill="none"/>
+
+  <!-- ===================== paths ===================== -->
+  <!-- gray: read the wiki -->
+  <path class="p gray" marker-end="url(#ah-gray)" d="M100,428 C100,600 200,680 322,680"/>
+  <text class="sub" x="40" y="560">read the wiki</text>
+
+  <!-- 1 blue: open a club site -->
+  <path class="p blue" marker-end="url(#ah-blue)" d="M150,330 C170,230 210,170 276,170"/>
+  <path class="p blue thick" marker-end="url(#ah-blue)" d="M442,180 C500,180 520,258 560,258"/>
+  <rect class="lbl-bg" x="452" y="226" width="62" height="18" rx="4"/>
+  <text class="sub" x="456" y="239" style="fill:var(--blue)">tunnel</text>
+  <path class="p blue" marker-end="url(#ah-blue)" d="M704,261 L714,261"/>
+  <path class="p blue" marker-end="url(#ah-blue)" d="M864,250 C884,250 876,350 894,354"/>
+  <path class="p blue" marker-end="url(#ah-blue)" d="M864,282 C886,300 874,470 894,476"/>
+  <path class="p blue dash" marker-end="url(#ah-blue)" d="M1100,314 L1100,294"/>
+  <text class="sub" x="1092" y="309" font-size="10" text-anchor="end" style="fill:var(--blue)">who is this?</text>
+
+  <!-- 2 orange: join the VPN -->
+  <path class="p orange" marker-end="url(#ah-orange)" d="M128,330 C150,140 330,75 727,75"/>
+  <path class="p orange" marker-end="url(#ah-orange)" d="M790,92 L790,224"/>
+  <path class="p orange" marker-end="url(#ah-orange)" d="M790,294 L790,314"/>
+  <path class="p orange dash" marker-end="url(#ah-orange)" d="M864,340 C886,330 876,250 894,246"/>
+  <text class="sub" x="904" y="306" font-size="10" style="fill:var(--orange)">sign in</text>
+
+  <!-- 3 green: on the VPN -->
+  <path class="p green thick" marker-start="url(#ah-green)" marker-end="url(#ah-green)" d="M206,404 C330,460 430,468 560,468"/>
+    <path class="p green dot" marker-end="url(#ah-green)" d="M180,412 C200,480 250,518 312,518"/>
+  <path class="p green dot" marker-end="url(#ah-green)" d="M396,516 C450,516 500,500 556,482"/>
+  <path class="p green dash" marker-end="url(#ah-green)" d="M192,384 C300,380 450,352 560,352"/>
+  <text class="sub" x="450" y="345" font-size="10" style="fill:var(--green)">club names</text>
+  <path class="p green" marker-end="url(#ah-green)" d="M700,506 C700,560 740,640 812,682"/>
+
+  <!-- scorers watch the ranges -->
+  <path class="p gray dash" stroke-width="1.8" d="M1020,524 L1020,604"/>
+  <text class="sub" x="1028" y="572">scores</text>
+
+  <!-- number badges -->
+  <g class="badge"><circle cx="186" cy="232" r="13" fill="#1E90FF"/><text x="181.5" y="237">1</text></g>
+  <g class="badge"><circle cx="214" cy="112" r="13" fill="#F08A00"/><text x="209.5" y="117">2</text></g>
+  <g class="badge"><circle cx="318" cy="452" r="13" fill="#00A844"/><text x="313.5" y="457">3</text></g>
+
+  <!-- ===================== legend ===================== -->
+  <g transform="translate(40,808)">
+    <line class="p blue" x1="0" y1="0" x2="28" y2="0"/><text x="36" y="4">1 open a club site</text>
+    <line class="p orange" x1="200" y1="0" x2="228" y2="0"/><text x="236" y="4">2 join the VPN</text>
+    <line class="p green" x1="380" y1="0" x2="408" y2="0"/><text x="416" y="4">3 your VPN traffic</text>
+    <line class="p gray dash" x1="590" y1="0" x2="618" y2="0"/><text x="626" y="4">dashed: sign-in check</text>
+    <line class="p green dot" x1="820" y1="0" x2="848" y2="0"/><text x="856" y="4">dotted: fallback path</text>
+  </g>
+</svg>
