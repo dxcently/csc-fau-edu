@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
   },
   {
+    "date": "2026-12-09T03:25:38-05:00",
+    "source": "BleepingComputer",
+    "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+    "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
+  },
+  {
     "date": "2026-12-09T00:42:14+00:00",
     "source": "Krebs on Security",
     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -34,12 +40,6 @@
     "source": "BleepingComputer",
     "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
     "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
-  },
-  {
-    "date": "2026-12-08T16:55:55-05:00",
-    "source": "BleepingComputer",
-    "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-    "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
   },
   {
     "date": "2026-12-02T15:17:48+00:00",
