@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
   },
   {
+    "date": "2026-12-09T05:50:25-05:00",
+    "source": "BleepingComputer",
+    "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
+  },
+  {
     "date": "2026-12-09T04:44:22-05:00",
     "source": "BleepingComputer",
     "title": "Microsoft fixes boot issues caused by recent Windows updates",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
-  },
-  {
-    "date": "2026-12-09T03:25:38-05:00",
-    "source": "BleepingComputer",
-    "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-    "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
   },
   {
     "date": "2026-12-09T00:42:14+00:00",
