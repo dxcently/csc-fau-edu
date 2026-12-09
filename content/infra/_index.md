@@ -87,17 +87,69 @@ a snapshot.
 
 ## The Big Picture
 
+This is how the pieces connect. Machines are named by their job, not their real names. The three numbered paths are colored: **blue** opens a club site, **orange** joins the VPN, **green** is your traffic once you are on the VPN.
+
 {{< mermaid >}}
-flowchart TD
-    you([You]) -->|"browser"| cf["Cloudflare tunnel"]
-    cf --> edge["Edge server<br/>HTTPS front door"]
-    edge --> idp["Identity server<br/>club sign-in"]
-    edge --> svc["Club services<br/>Gitea, scorers, account page"]
-    svc -. "who is this?" .-> idp
-    you -->|"Tailscale app"| vpn["VPN control server<br/>on the edge server"]
-    vpn -. "sign in" .-> idp
-    vpn --> ranges["Practice ranges<br/>hypervisor cluster"]
+flowchart LR
+    you(["Your laptop or phone"])
+
+    subgraph internet["The internet"]
+        cf["Cloudflare<br/>DNS + tunnel"]
+        relay["Tailscale relays<br/>(only if a direct path fails)"]
+        wiki["FAU web server<br/>this wiki"]
+    end
+
+    subgraph lab["Club lab network"]
+        router["Border router<br/>lets in HTTPS only"]
+
+        subgraph cluster["Proxmox cluster"]
+            subgraph edgevm["Edge VM (NixOS)"]
+                tunnel["Tunnel connector<br/>dials out to Cloudflare"]
+                caddy["Caddy<br/>HTTPS front door"]
+                hs["Headscale<br/>VPN control server"]
+                dns["Club DNS<br/>club names for VPN users"]
+                gw["VPN gateway<br/>route into the ranges"]
+            end
+            idp["Identity VM<br/>Authentik: your club account"]
+            svc["Services VM (NixOS)<br/>Gitea and officer tools"]
+            ranges["Practice ranges<br/>VMs you may attack"]
+            scorer["Scorers"]
+        end
+    end
+
+    you -->|"read the wiki"| wiki
+    you -->|"1 open a club site"| cf
+    cf ==>|"through the tunnel"| tunnel
+    tunnel --> caddy
+    caddy --> svc
+    caddy --> idp
+    caddy --> scorer
+    svc -.->|"who is this?"| idp
+
+    you -->|"2 join the VPN"| router
+    router --> caddy
+    caddy --> hs
+    hs -.->|"sign in"| idp
+
+    you <==>|"3 encrypted VPN tunnel"| gw
+    you -.-> relay -.-> gw
+    you -.->|"club names"| dns
+    gw --> ranges
+    ranges -.- scorer
+    linkStyle 1,2,3,4,7 stroke:#1E90FF,stroke-width:2px
+    linkStyle 8,9,10,11 stroke:#FF8C00,stroke-width:2px
+    linkStyle 12,13,14,15,16 stroke:#00B83A,stroke-width:2px
 {{< /mermaid >}}
+
+### Follow a request
+
+**1. Opening a club site, like Gitea (blue).** Your browser asks Cloudflare for the name. Cloudflare does not connect to the lab: the lab's tunnel connector already holds an outbound connection open to Cloudflare, and your request comes back down that connection. Caddy, the front door on the edge VM, picks the right service by name. The service sends you to the identity VM to sign in, then trusts the answer. No port is open on the lab's router for this path.
+
+**2. Joining the VPN (orange).** The Tailscale app talks to Headscale, the VPN control server. This is the one path that comes straight in: the border router forwards HTTPS to the edge VM, and Caddy passes only the VPN's own requests through. Headscale sends you to the same club sign-in. Once you are in, it hands your device the network map: which devices exist, their keys, and which routes you may use.
+
+**3. Reaching a range (green).** Your device now builds an encrypted WireGuard tunnel straight to the VPN gateway on the edge VM. If a firewall blocks a direct path, the traffic goes through a Tailscale relay instead; the relay only passes encrypted packets and cannot read them. The gateway routes you into the practice range network. Club names resolve through the club DNS, and only for club names. The rest of your traffic never touches the VPN.
+
+**What is not on the map.** The officer tools, the management side of the cluster and anything you are not allowed to touch. The VPN's access rules decide what your device can reach; seeing a machine on the network does not make it a target. See the [rules of engagement](/lab/#rules-of-engagement).
 
 ---
 
