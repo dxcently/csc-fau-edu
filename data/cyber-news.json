@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-09T00:42:14+00:00",
+    "source": "Krebs on Security",
+    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+  },
+  {
     "date": "2026-12-08T22:11:03+05:30",
     "source": "The Hacker News",
     "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
@@ -46,11 +52,5 @@
     "source": "Krebs on Security",
     "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
     "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
-  },
-  {
-    "date": "2026-11-18T02:52:04+00:00",
-    "source": "Krebs on Security",
-    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
   }
 ]
