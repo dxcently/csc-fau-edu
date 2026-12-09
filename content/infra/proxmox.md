@@ -1,8 +1,9 @@
 +++
 title = "Proxmox"
-weight = 1
+weight = 6
 description = "Proxmox VE as the bare-metal hypervisor that runs the club lab, and the concepts you need to understand it."
 icon = "fa-solid fa-hard-drive"
+aliases = ["/lab/proxmox/"]
 +++
 
 Proxmox VE is the hypervisor most homelab and club setups reach for when a
@@ -127,7 +128,7 @@ club lab is a different goal, and it needs a shared box.
 
 A laptop hypervisor is limited by that one laptop's CPU, memory, and disk.
 A range with a domain controller, several clients, and a server (see
-[Building an End-to-End Range](./building-a-range)) is heavier than most
+[Building an End-to-End Range](/infra/building-a-range/)) is heavier than most
 laptops can run well, especially alongside the owner's normal schoolwork.
 
 A shared server also means everyone works from the same environment. A
@@ -139,6 +140,6 @@ club lab over a personal one.
 ---
 
 > [!info] How the Club Uses This
-> The club lab is a Proxmox cluster. See [Club Lab](/lab/) for what runs on
-> it and how members get access, and [Ranges](./ranges) for the ranges
-> themselves.
+> The club lab is a Proxmox cluster. See [Ranges](/infra/ranges/) for what runs on
+> it, how members get access and the rules, and [Club Infrastructure](/infra/)
+> for how it all connects.

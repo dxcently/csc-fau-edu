@@ -1,18 +1,52 @@
 +++
 title = "Ranges"
-weight = 3
-description = "The ranges the club runs: practice ranges for members, competition ranges for events, how to use them and how to report a problem."
+weight = 4
+description = "The ranges the club runs: how to get access, the rules of engagement, practice and competition ranges, and how to report a problem."
 icon = "fa-solid fa-crosshairs"
+aliases = ["/lab/ranges/"]
 +++
 
-[Building an End-to-End Range](./building-a-range) explains what a range is
+[Building an End-to-End Range](/infra/building-a-range/) explains what a range is
 in general. This page is about the ones the club actually runs on its
-[Proxmox](./proxmox) cluster: who they are for, how you get to them, and
+[Proxmox](/infra/proxmox/) cluster: who they are for, how you get to them, and
 what to do when something goes wrong.
 
 There are two kinds, and they exist for different reasons. A practice range
 is there all the time, so you can work at your own pace. A competition
 range exists for one event, so every team gets the same fair start.
+
+---
+
+## Getting Access
+
+You need two things:
+
+1. **An approved club account.** An `@fau.edu` address is approved as soon
+   as you confirm your email; any other address waits for an officer. Until
+   then the account opens nothing. See [Club Account](/infra/account/).
+2. **The club VPN.** Sign in to it with that same account. Once you are
+   connected, the practice range is reachable from your own machine. See
+   [VPN](/infra/vpn/).
+
+---
+
+## Rules of Engagement
+
+The lab only works if everyone stays inside it.
+
+- **Only attack what is in scope.** The practice range you were given, or
+  the range for the event you are in. Nothing else.
+- **Reachable is not the same as in scope.** Being able to connect to a
+  machine over the VPN does not make it a target. The servers that run the
+  lab, the VPN, the club's websites and other members' machines are never in
+  scope.
+- **Scope is announced, not guessed.** Officers announce what is in scope
+  for each range and each event, in the club Discord or in the event brief.
+  If you have not been told a machine is in scope, it is not.
+- **Unsure? Stop and ask.** Ask an officer before you touch it, not after.
+
+If you find you can reach something you should not, stop there and tell an
+officer. That is a useful report, not a mistake.
 
 ---
 
@@ -29,11 +63,10 @@ events, and you do not need to book it.
 - **Resets:** breaking things is the point. When a range is broken badly
   enough that it is no longer useful, officers can roll its machines back to
   a known-good snapshot — the same idea the
-  [Proxmox](./proxmox#3-storage-and-snapshots) page explains.
+  [Proxmox](/infra/proxmox/#3-storage-and-snapshots) page explains.
 
 Your VPN access gives you the practice range, not the machines that run the
-lab. Only attack what you have been told is in scope; see the rules on the
-[Club Lab](/lab/#rules-of-engagement) page.
+lab. Only attack what you have been told is in scope; see [Rules of Engagement](#rules-of-engagement) above.
 
 ---
 
@@ -66,7 +99,7 @@ The plan:
 ## 3. How Ranges Are Run
 
 Ranges are built from **templates** — clean, pre-built machines that new
-range VMs are cloned from (see [Proxmox](./proxmox#5-templates-and-cloning)).
+range VMs are cloned from (see [Proxmox](/infra/proxmox/#5-templates-and-cloning)).
 The cluster runs **Ludus**, an open-source tool that builds ranges on
 Proxmox: it clones the machines from templates and sets up their networks,
 so a range is rebuilt by a tool instead of by hand.

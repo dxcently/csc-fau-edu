@@ -1,7 +1,7 @@
 +++
 title = "Club Infrastructure"
-weight = 45
-description = "How the club's own servers fit together: one club account, the websites, the VPN, and the practice ranges."
+weight = 40
+description = "How the club's own servers fit together: one club account, the websites, the VPN, the lab and its practice ranges, and the rules for using them."
 icon = "fa-solid fa-network-wired"
 +++
 
@@ -77,7 +77,7 @@ setup.
 The practice ranges run on a **Proxmox** cluster: several physical servers
 that run many virtual machines. A **range** is a group of those VMs wired into
 a small network you are allowed to attack. Each practice range has its own
-scorer. See [Club Lab](/lab/) for what a range is and how one is built.
+scorer. See [How a Lab Works](/infra/lab/) for what a range is, and [Ranges](/infra/ranges/) for the ones the club runs.
 
 Members reach the practice ranges over the VPN. Officers have extra access to
 manage range machines, such as opening a console or rolling a machine back to
@@ -99,7 +99,7 @@ This is how the pieces connect. The three numbered paths are colored: **blue** o
 
 **3. Reaching a range (green).** Your device now builds an encrypted WireGuard tunnel straight to the VPN gateway on the edge VM. If a firewall blocks a direct path, the traffic goes through a Tailscale relay instead; the relay only passes encrypted packets and cannot read them. The gateway routes you into the practice range network. Club names resolve through the club DNS, and only for club names. The rest of your traffic never touches the VPN.
 
-**What is not on the map.** The officer tools, the management side of the cluster and anything you are not allowed to touch. The VPN's access rules decide what your device can reach; seeing a machine on the network does not make it a target. See the [rules of engagement](/lab/#rules-of-engagement).
+**What is not on the map.** The officer tools, the management side of the cluster and anything you are not allowed to touch. The VPN's access rules decide what your device can reach; seeing a machine on the network does not make it a target. See the [rules of engagement](/infra/ranges/#rules-of-engagement).
 
 ---
 
@@ -117,5 +117,3 @@ works.
 ## Pages in This Section
 
 {{< section-grid >}}
-
-The lab and its ranges have their own section: [Club Lab](/lab/).

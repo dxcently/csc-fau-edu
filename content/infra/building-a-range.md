@@ -1,8 +1,9 @@
 +++
 title = "Building an End-to-End Range"
-weight = 2
+weight = 7
 description = "How individual VMs get wired together into one range that behaves like a small company network."
 icon = "fa-solid fa-diagram-project"
+aliases = ["/lab/building-a-range/"]
 +++
 
 One VM is a target. It is not a *range*. A range is what you get when
@@ -148,5 +149,5 @@ learn something real from stage one.
 ---
 
 > [!info] How the Club Uses This
-> See [Ranges](./ranges) for the ranges the club runs today, how members
+> See [Ranges](/infra/ranges/) for the ranges the club runs today, how members
 > reach them, and how to report a problem.

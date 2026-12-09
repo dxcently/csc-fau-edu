@@ -53,7 +53,7 @@ below is in the order a new member does it.
 4. **Read the [roadmap](/learn/roadmap/).** It is the honest map from
    knowing nothing to competing. Read it once, all the way through.
 5. **Pick one thing and do it.** A first [CTF](/compete/ctf/), a
-   [Learn](/learn/) section, or a box in the [Club Lab](/lab/). Ask in Discord
+   [Learn](/learn/) section, or a box in the [club lab](/infra/ranges/). Ask in Discord
    when you get stuck. Everyone gets stuck.
 
 ## The club account
