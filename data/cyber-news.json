@@ -1,27 +1,27 @@
 [
   {
-    "date": "2026-12-09T10:22:38+05:30",
+    "date": "2026-12-09T12:34:21+05:30",
     "source": "The Hacker News",
-    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
+    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+  },
+  {
+    "date": "2026-12-09T12:12:54+05:30",
+    "source": "The Hacker News",
+    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+  },
+  {
+    "date": "2026-12-09T11:52:36+05:30",
+    "source": "The Hacker News",
+    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+    "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
   },
   {
     "date": "2026-12-09T00:42:14+00:00",
     "source": "Krebs on Security",
     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
-  },
-  {
-    "date": "2026-12-08T22:11:03+05:30",
-    "source": "The Hacker News",
-    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-    "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
-  },
-  {
-    "date": "2026-12-08T19:01:48+05:30",
-    "source": "The Hacker News",
-    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-    "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
   },
   {
     "date": "2026-12-08T17:56:57-05:00",
