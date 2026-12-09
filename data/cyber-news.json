@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
   },
   {
+    "date": "2026-12-09T18:05:10-05:00",
+    "source": "BleepingComputer",
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+  },
+  {
     "date": "2026-12-09T15:57:15-05:00",
     "source": "BleepingComputer",
     "title": "Bare metal host Latitude.sh breach led to customer server hacks",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
     "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
-  },
-  {
-    "date": "2026-12-09T10:52:58-05:00",
-    "source": "BleepingComputer",
-    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
   },
   {
     "date": "2026-12-09T00:42:14+00:00",
