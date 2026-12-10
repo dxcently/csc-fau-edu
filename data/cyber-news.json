@@ -1,21 +1,21 @@
 [
   {
+    "date": "2026-12-10T16:49:29+05:30",
+    "source": "The Hacker News",
+    "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+    "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"
+  },
+  {
+    "date": "2026-12-10T16:15:54+05:30",
+    "source": "The Hacker News",
+    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+    "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+  },
+  {
     "date": "2026-12-10T12:57:01+05:30",
     "source": "The Hacker News",
     "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
     "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
-  },
-  {
-    "date": "2026-12-10T12:11:22+05:30",
-    "source": "The Hacker News",
-    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
-  },
-  {
-    "date": "2026-12-10T11:55:53+05:30",
-    "source": "The Hacker News",
-    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-    "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
   },
   {
     "date": "2026-12-10T05:52:26-05:00",
