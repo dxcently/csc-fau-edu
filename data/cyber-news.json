@@ -6,6 +6,12 @@
     "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
   },
   {
+    "date": "2026-12-10T02:35:31-05:00",
+    "source": "BleepingComputer",
+    "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+  },
+  {
     "date": "2026-12-09T22:58:54+05:30",
     "source": "The Hacker News",
     "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Bare metal host Latitude.sh breach led to customer server hacks",
     "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
-  },
-  {
-    "date": "2026-12-09T15:11:08-05:00",
-    "source": "BleepingComputer",
-    "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
   },
   {
     "date": "2026-12-09T00:42:14+00:00",
