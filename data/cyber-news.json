@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
   },
   {
+    "date": "2026-12-10T15:18:19-05:00",
+    "source": "BleepingComputer",
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+  },
+  {
     "date": "2026-12-10T14:39:59-05:00",
     "source": "BleepingComputer",
     "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Threat hunting with Wazuh: Finding threats that evade detection",
     "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/"
-  },
-  {
-    "date": "2026-12-10T12:14:11-05:00",
-    "source": "BleepingComputer",
-    "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
   },
   {
     "date": "2026-12-09T00:42:14+00:00",
