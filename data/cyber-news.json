@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-10T19:30:57+05:30",
+    "source": "The Hacker News",
+    "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+  },
+  {
     "date": "2026-12-10T16:49:29+05:30",
     "source": "The Hacker News",
     "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
     "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
-  },
-  {
-    "date": "2026-12-10T12:57:01+05:30",
-    "source": "The Hacker News",
-    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
   },
   {
     "date": "2026-12-10T09:04:41-05:00",
