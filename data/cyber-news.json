@@ -6,6 +6,12 @@
     "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
   },
   {
+    "date": "2026-12-10T03:01:11-05:00",
+    "source": "BleepingComputer",
+    "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+    "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+  },
+  {
     "date": "2026-12-10T02:35:31-05:00",
     "source": "BleepingComputer",
     "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "HashiCorp confirms Terraform cloud breach, suspends services",
     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
-  },
-  {
-    "date": "2026-12-09T15:57:15-05:00",
-    "source": "BleepingComputer",
-    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-    "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
   },
   {
     "date": "2026-12-09T00:42:14+00:00",
