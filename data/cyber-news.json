@@ -1,9 +1,21 @@
 [
   {
-    "date": "2026-12-10T11:50:08+05:30",
+    "date": "2026-12-10T12:57:01+05:30",
     "source": "The Hacker News",
-    "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+  },
+  {
+    "date": "2026-12-10T12:11:22+05:30",
+    "source": "The Hacker News",
+    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+  },
+  {
+    "date": "2026-12-10T11:55:53+05:30",
+    "source": "The Hacker News",
+    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
   },
   {
     "date": "2026-12-10T03:01:11-05:00",
@@ -16,18 +28,6 @@
     "source": "BleepingComputer",
     "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
     "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
-  },
-  {
-    "date": "2026-12-09T22:58:54+05:30",
-    "source": "The Hacker News",
-    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
-  },
-  {
-    "date": "2026-12-09T20:24:01+05:30",
-    "source": "The Hacker News",
-    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
   },
   {
     "date": "2026-12-09T18:05:10-05:00",
