@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
   },
   {
+    "date": "2026-12-10T03:40:20-05:00",
+    "source": "BleepingComputer",
+    "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
+  },
+  {
     "date": "2026-12-10T03:01:11-05:00",
     "source": "BleepingComputer",
     "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
     "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
-  },
-  {
-    "date": "2026-12-09T18:05:10-05:00",
-    "source": "BleepingComputer",
-    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
   },
   {
     "date": "2026-12-09T00:42:14+00:00",
