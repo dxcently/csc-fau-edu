@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-11T14:49:37+05:30",
+    "source": "The Hacker News",
+    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+  },
+  {
     "date": "2026-12-11T13:43:21+05:30",
     "source": "The Hacker News",
     "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
     "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
-  },
-  {
-    "date": "2026-12-11T12:36:30+05:30",
-    "source": "The Hacker News",
-    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-    "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
   },
   {
     "date": "2026-12-11T04:34:17-05:00",
