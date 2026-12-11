@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
   },
   {
+    "date": "2026-12-11T15:16:48-05:00",
+    "source": "BleepingComputer",
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+  },
+  {
     "date": "2026-12-11T14:28:28-05:00",
     "source": "BleepingComputer",
     "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
@@ -34,12 +40,6 @@
     "source": "Krebs on Security",
     "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
     "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
-  },
-  {
-    "date": "2026-12-11T12:48:35-05:00",
-    "source": "BleepingComputer",
-    "title": "Unpatched critical orjson Python library flaws allow code execution",
-    "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
   },
   {
     "date": "2026-12-09T00:42:14+00:00",
