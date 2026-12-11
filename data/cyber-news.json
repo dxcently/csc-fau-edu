@@ -6,6 +6,12 @@
     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
   },
   {
+    "date": "2026-12-11T02:04:46-05:00",
+    "source": "BleepingComputer",
+    "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+  },
+  {
     "date": "2026-12-11T00:14:25+05:30",
     "source": "The Hacker News",
     "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
     "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
-  },
-  {
-    "date": "2026-12-10T16:38:10-05:00",
-    "source": "BleepingComputer",
-    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-    "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
   },
   {
     "date": "2026-12-09T00:42:14+00:00",
