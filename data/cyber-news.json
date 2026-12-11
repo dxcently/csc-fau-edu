@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-11T19:07:18+05:30",
+    "source": "The Hacker News",
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+  },
+  {
     "date": "2026-12-11T18:10:00+05:30",
     "source": "The Hacker News",
     "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
     "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
-  },
-  {
-    "date": "2026-12-11T14:49:37+05:30",
-    "source": "The Hacker News",
-    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-    "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
   },
   {
     "date": "2026-12-11T13:07:34+00:00",
