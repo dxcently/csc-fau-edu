@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-12T17:18:35+05:30",
+    "source": "The Hacker News",
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+  },
+  {
     "date": "2026-12-12T16:23:27+05:30",
     "source": "The Hacker News",
     "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
-  },
-  {
-    "date": "2026-12-12T15:14:28+05:30",
-    "source": "The Hacker News",
-    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-    "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
   },
   {
     "date": "2026-12-11T15:16:48-05:00",
