@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
   },
   {
+    "date": "2026-12-14T15:59:49-05:00",
+    "source": "BleepingComputer",
+    "title": "Official Windows Mailbird installer compromised to push malware",
+    "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+  },
+  {
     "date": "2026-12-14T14:32:22-05:00",
     "source": "BleepingComputer",
     "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
     "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
-  },
-  {
-    "date": "2026-12-14T10:01:11-05:00",
-    "source": "BleepingComputer",
-    "title": "Backup is now a security control: Building the 2027 MSP stack",
-    "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/"
   },
   {
     "date": "2026-12-11T13:07:34+00:00",
