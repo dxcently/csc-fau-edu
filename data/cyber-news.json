@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
   },
   {
+    "date": "2026-12-14T14:32:22-05:00",
+    "source": "BleepingComputer",
+    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
+  },
+  {
     "date": "2026-12-14T11:36:17-05:00",
     "source": "BleepingComputer",
     "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Backup is now a security control: Building the 2027 MSP stack",
     "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/"
-  },
-  {
-    "date": "2026-12-14T09:04:56-05:00",
-    "source": "BleepingComputer",
-    "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
   },
   {
     "date": "2026-12-11T13:07:34+00:00",
