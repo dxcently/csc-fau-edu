@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-14T16:29:08+05:30",
+    "source": "The Hacker News",
+    "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+    "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+  },
+  {
     "date": "2026-12-14T15:33:00+05:30",
     "source": "The Hacker News",
     "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
     "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
-  },
-  {
-    "date": "2026-12-14T13:27:25+05:30",
-    "source": "The Hacker News",
-    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
   },
   {
     "date": "2026-12-14T05:40:07-05:00",
