@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-14T17:10:03+05:30",
+    "source": "The Hacker News",
+    "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+    "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html"
+  },
+  {
     "date": "2026-12-14T16:29:08+05:30",
     "source": "The Hacker News",
     "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
     "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
-  },
-  {
-    "date": "2026-12-14T14:58:23+05:30",
-    "source": "The Hacker News",
-    "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-    "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
   },
   {
     "date": "2026-12-14T06:46:23-05:00",
