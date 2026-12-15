@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-15T02:29:12-05:00",
+    "source": "BleepingComputer",
+    "title": "Barnes & Noble discloses data breach exposing customer info",
+    "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+  },
+  {
     "date": "2026-12-14T22:31:55+05:30",
     "source": "The Hacker News",
     "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Official Windows Mailbird installer compromised to push malware",
     "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
-  },
-  {
-    "date": "2026-12-14T14:32:22-05:00",
-    "source": "BleepingComputer",
-    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-    "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
   },
   {
     "date": "2026-12-11T13:07:34+00:00",
