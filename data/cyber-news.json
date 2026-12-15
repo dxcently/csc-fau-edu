@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-15T03:47:51-05:00",
+    "source": "BleepingComputer",
+    "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
+  },
+  {
     "date": "2026-12-15T02:29:12-05:00",
     "source": "BleepingComputer",
     "title": "Barnes & Noble discloses data breach exposing customer info",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
     "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
-  },
-  {
-    "date": "2026-12-14T15:59:49-05:00",
-    "source": "BleepingComputer",
-    "title": "Official Windows Mailbird installer compromised to push malware",
-    "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
   },
   {
     "date": "2026-12-11T13:07:34+00:00",
