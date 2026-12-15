@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-15T03:55:30-05:00",
+    "source": "BleepingComputer",
+    "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+  },
+  {
     "date": "2026-12-15T03:47:51-05:00",
     "source": "BleepingComputer",
     "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
@@ -28,12 +34,6 @@
     "source": "The Hacker News",
     "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
     "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
-  },
-  {
-    "date": "2026-12-14T16:56:54-05:00",
-    "source": "BleepingComputer",
-    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
   },
   {
     "date": "2026-12-11T13:07:34+00:00",
