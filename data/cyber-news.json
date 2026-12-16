@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
   },
   {
+    "date": "2026-12-16T14:04:36-05:00",
+    "source": "BleepingComputer",
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+  },
+  {
     "date": "2026-12-16T13:15:05-05:00",
     "source": "BleepingComputer",
     "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
     "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
-  },
-  {
-    "date": "2026-12-16T10:28:51-05:00",
-    "source": "BleepingComputer",
-    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
   },
   {
     "date": "2026-12-16T03:00:29+00:00",
