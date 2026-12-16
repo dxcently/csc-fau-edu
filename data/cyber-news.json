@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
   },
   {
+    "date": "2026-12-16T16:37:40-05:00",
+    "source": "BleepingComputer",
+    "title": "Hostelworld data breach exposes guest bookings, contact details",
+    "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+  },
+  {
     "date": "2026-12-16T15:46:03-05:00",
     "source": "BleepingComputer",
     "title": "Resy dining reservation service taken offline after security incident",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
-  },
-  {
-    "date": "2026-12-16T14:04:36-05:00",
-    "source": "BleepingComputer",
-    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
   },
   {
     "date": "2026-12-16T03:00:29+00:00",
