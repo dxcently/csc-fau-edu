@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
   },
   {
+    "date": "2026-12-16T13:15:05-05:00",
+    "source": "BleepingComputer",
+    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+  },
+  {
     "date": "2026-12-16T11:46:07-05:00",
     "source": "BleepingComputer",
     "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
-  },
-  {
-    "date": "2026-12-16T10:00:10-05:00",
-    "source": "BleepingComputer",
-    "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-    "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/"
   },
   {
     "date": "2026-12-16T03:00:29+00:00",
