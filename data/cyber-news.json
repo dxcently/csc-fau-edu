@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
   },
   {
+    "date": "2026-12-16T08:01:09-05:00",
+    "source": "BleepingComputer",
+    "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+    "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/"
+  },
+  {
     "date": "2026-12-16T05:54:04-05:00",
     "source": "BleepingComputer",
     "title": "Microsoft fixes Windows Hello issues caused by December updates",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Allstate blames service disruptions on AI-driven cyberattacks",
     "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
-  },
-  {
-    "date": "2026-12-16T03:29:14-05:00",
-    "source": "BleepingComputer",
-    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
   },
   {
     "date": "2026-12-16T03:00:29+00:00",
