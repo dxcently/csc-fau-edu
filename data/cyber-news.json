@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
   },
   {
+    "date": "2026-12-16T15:42:34-05:00",
+    "source": "BleepingComputer",
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+  },
+  {
     "date": "2026-12-16T14:04:36-05:00",
     "source": "BleepingComputer",
     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
     "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
-  },
-  {
-    "date": "2026-12-16T11:46:07-05:00",
-    "source": "BleepingComputer",
-    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-    "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
   },
   {
     "date": "2026-12-16T03:00:29+00:00",
