@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-16T03:00:29+00:00",
+    "source": "Krebs on Security",
+    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+  },
+  {
     "date": "2026-12-15T21:52:43+05:30",
     "source": "The Hacker News",
     "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
@@ -46,11 +52,5 @@
     "source": "Krebs on Security",
     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
-  },
-  {
-    "date": "2026-12-02T15:17:48+00:00",
-    "source": "Krebs on Security",
-    "title": "Lawmakers Probe Data Security at ID Verification Firms",
-    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
   }
 ]
