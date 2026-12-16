@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-16T12:44:09+05:30",
+    "source": "The Hacker News",
+    "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+    "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+  },
+  {
     "date": "2026-12-16T11:56:32+05:30",
     "source": "The Hacker News",
     "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
@@ -10,6 +16,12 @@
     "source": "The Hacker News",
     "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+  },
+  {
+    "date": "2026-12-16T03:29:14-05:00",
+    "source": "BleepingComputer",
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
   },
   {
     "date": "2026-12-16T03:00:29+00:00",
@@ -24,22 +36,10 @@
     "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
   },
   {
-    "date": "2026-12-15T21:52:43+05:30",
-    "source": "The Hacker News",
-    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
-  },
-  {
     "date": "2026-12-15T15:53:52-05:00",
     "source": "BleepingComputer",
     "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
     "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
-  },
-  {
-    "date": "2026-12-15T15:00:03-05:00",
-    "source": "BleepingComputer",
-    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
   },
   {
     "date": "2026-12-11T13:07:34+00:00",
