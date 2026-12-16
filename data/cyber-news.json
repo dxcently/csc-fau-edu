@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-16T18:24:08+05:30",
+    "source": "The Hacker News",
+    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+    "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+  },
+  {
     "date": "2026-12-16T17:16:04+05:30",
     "source": "The Hacker News",
     "title": "Rebuild the planet",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
     "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
-  },
-  {
-    "date": "2026-12-16T15:54:02+05:30",
-    "source": "The Hacker News",
-    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
   },
   {
     "date": "2026-12-16T08:01:09-05:00",
