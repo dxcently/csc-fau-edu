@@ -1,21 +1,21 @@
 [
   {
+    "date": "2026-12-17T00:56:51+05:30",
+    "source": "The Hacker News",
+    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+  },
+  {
+    "date": "2026-12-17T00:19:03+05:30",
+    "source": "The Hacker News",
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+  },
+  {
     "date": "2026-12-16T22:30:55+05:30",
     "source": "The Hacker News",
     "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
     "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
-  },
-  {
-    "date": "2026-12-16T22:26:17+05:30",
-    "source": "The Hacker News",
-    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-    "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
-  },
-  {
-    "date": "2026-12-16T20:46:11+05:30",
-    "source": "The Hacker News",
-    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-    "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
   },
   {
     "date": "2026-12-16T14:04:36-05:00",
