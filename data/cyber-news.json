@@ -1,21 +1,21 @@
 [
   {
+    "date": "2026-12-16T22:30:55+05:30",
+    "source": "The Hacker News",
+    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+  },
+  {
+    "date": "2026-12-16T22:26:17+05:30",
+    "source": "The Hacker News",
+    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+  },
+  {
     "date": "2026-12-16T20:46:11+05:30",
     "source": "The Hacker News",
     "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
     "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
-  },
-  {
-    "date": "2026-12-16T18:24:08+05:30",
-    "source": "The Hacker News",
-    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-    "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
-  },
-  {
-    "date": "2026-12-16T17:16:04+05:30",
-    "source": "The Hacker News",
-    "title": "Rebuild the planet",
-    "url": "https://thehackernews.com/2026/12/rebuild-planet.html"
   },
   {
     "date": "2026-12-16T11:46:07-05:00",
