@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-16T20:46:11+05:30",
+    "source": "The Hacker News",
+    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+    "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
+  },
+  {
     "date": "2026-12-16T18:24:08+05:30",
     "source": "The Hacker News",
     "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "Rebuild the planet",
     "url": "https://thehackernews.com/2026/12/rebuild-planet.html"
-  },
-  {
-    "date": "2026-12-16T16:54:34+05:30",
-    "source": "The Hacker News",
-    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-    "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
   },
   {
     "date": "2026-12-16T10:28:51-05:00",
