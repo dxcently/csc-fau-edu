@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-18T00:25:47+05:30",
+    "source": "The Hacker News",
+    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+    "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+  },
+  {
     "date": "2026-12-17T20:25:00+05:30",
     "source": "The Hacker News",
     "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
     "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
-  },
-  {
-    "date": "2026-12-17T19:54:20+05:30",
-    "source": "The Hacker News",
-    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-    "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
   },
   {
     "date": "2026-12-17T12:32:37-05:00",
