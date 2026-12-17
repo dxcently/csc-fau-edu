@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
   },
   {
+    "date": "2026-12-17T09:27:54-05:00",
+    "source": "BleepingComputer",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+  },
+  {
     "date": "2026-12-17T08:24:48-05:00",
     "source": "BleepingComputer",
     "title": "TikTok fined $2 bilion in Europe over addictive design",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
-  },
-  {
-    "date": "2026-12-17T06:19:46-05:00",
-    "source": "BleepingComputer",
-    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
   },
   {
     "date": "2026-12-16T03:00:29+00:00",
