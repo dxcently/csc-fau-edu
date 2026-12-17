@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-17T13:31:26+05:30",
+    "source": "The Hacker News",
+    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+  },
+  {
     "date": "2026-12-17T12:44:15+05:30",
     "source": "The Hacker News",
     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
-  },
-  {
-    "date": "2026-12-17T00:56:51+05:30",
-    "source": "The Hacker News",
-    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-    "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
   },
   {
     "date": "2026-12-16T20:34:34-05:00",
