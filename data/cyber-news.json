@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-17T10:46:22+05:30",
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+  },
+  {
     "date": "2026-12-17T00:56:51+05:30",
     "source": "The Hacker News",
     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-  },
-  {
-    "date": "2026-12-16T22:30:55+05:30",
-    "source": "The Hacker News",
-    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-    "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
   },
   {
     "date": "2026-12-16T20:34:34-05:00",
