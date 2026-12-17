@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
   },
   {
+    "date": "2026-12-17T11:38:25-05:00",
+    "source": "BleepingComputer",
+    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+  },
+  {
     "date": "2026-12-17T10:29:51-05:00",
     "source": "BleepingComputer",
     "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "NemesIIS exploitation: From reconnaissance to ransomware",
     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
-  },
-  {
-    "date": "2026-12-17T09:27:54-05:00",
-    "source": "BleepingComputer",
-    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
   },
   {
     "date": "2026-12-16T03:00:29+00:00",
