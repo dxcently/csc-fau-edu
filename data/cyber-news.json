@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-17T12:44:15+05:30",
+    "source": "The Hacker News",
+    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+  },
+  {
     "date": "2026-12-17T10:46:22+05:30",
     "source": "The Hacker News",
     "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
     "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
-  },
-  {
-    "date": "2026-12-17T00:19:03+05:30",
-    "source": "The Hacker News",
-    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
   },
   {
     "date": "2026-12-16T20:34:34-05:00",
