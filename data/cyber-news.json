@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
   },
   {
+    "date": "2026-12-17T15:19:23-05:00",
+    "source": "BleepingComputer",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+  },
+  {
     "date": "2026-12-17T14:24:00-05:00",
     "source": "BleepingComputer",
     "title": "Redis suffers security breach exposing customer database backups",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Germany sends Android device alerts to Keenadu malware victims",
     "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
-  },
-  {
-    "date": "2026-12-17T11:38:25-05:00",
-    "source": "BleepingComputer",
-    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
   },
   {
     "date": "2026-12-16T03:00:29+00:00",
