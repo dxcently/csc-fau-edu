@@ -1,21 +1,27 @@
 [
   {
-    "date": "2026-12-17T14:17:35+05:30",
+    "date": "2026-12-17T18:27:41+05:30",
     "source": "The Hacker News",
-    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-    "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
   },
   {
-    "date": "2026-12-17T14:06:28+05:30",
+    "date": "2026-12-17T18:10:00+05:30",
     "source": "The Hacker News",
-    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
   },
   {
-    "date": "2026-12-17T14:00:11+05:30",
+    "date": "2026-12-17T17:00:39+05:30",
     "source": "The Hacker News",
-    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-    "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+    "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+  },
+  {
+    "date": "2026-12-17T08:24:48-05:00",
+    "source": "BleepingComputer",
+    "title": "TikTok fined $2 bilion in Europe over addictive design",
+    "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
   },
   {
     "date": "2026-12-17T07:21:42-05:00",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
-  },
-  {
-    "date": "2026-12-17T05:00:00-05:00",
-    "source": "BleepingComputer",
-    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-    "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
   },
   {
     "date": "2026-12-16T03:00:29+00:00",
