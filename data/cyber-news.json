@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-18T16:43:35+05:30",
+    "source": "The Hacker News",
+    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+    "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+  },
+  {
     "date": "2026-12-18T14:26:08+05:30",
     "source": "The Hacker News",
     "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
-  },
-  {
-    "date": "2026-12-18T11:30:54+05:30",
-    "source": "The Hacker News",
-    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
   },
   {
     "date": "2026-12-18T05:20:40-05:00",
