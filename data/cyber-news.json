@@ -1,27 +1,27 @@
 [
   {
-    "date": "2026-12-18T23:15:31+05:30",
+    "date": "2026-12-19T12:53:54+05:30",
     "source": "The Hacker News",
-    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
   },
   {
-    "date": "2026-12-18T23:14:35+05:30",
+    "date": "2026-12-19T12:27:04+05:30",
     "source": "The Hacker News",
-    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+  },
+  {
+    "date": "2026-12-19T12:19:06+05:30",
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
   },
   {
     "date": "2026-12-18T17:41:27-05:00",
     "source": "BleepingComputer",
     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
-  },
-  {
-    "date": "2026-12-18T17:32:23+05:30",
-    "source": "The Hacker News",
-    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
   },
   {
     "date": "2026-12-18T16:11:31-05:00",
