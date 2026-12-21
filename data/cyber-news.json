@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-21T12:57:23+05:30",
+    "source": "The Hacker News",
+    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+  },
+  {
+    "date": "2026-12-20T22:53:54-05:00",
+    "source": "BleepingComputer",
+    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+  },
+  {
     "date": "2026-12-20T10:26:44-05:00",
     "source": "BleepingComputer",
     "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
@@ -18,22 +30,10 @@
     "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
   },
   {
-    "date": "2026-12-19T12:19:06+05:30",
-    "source": "The Hacker News",
-    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
-  },
-  {
     "date": "2026-12-19T10:26:32-05:00",
     "source": "BleepingComputer",
     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
     "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
-  },
-  {
-    "date": "2026-12-19T10:17:34-05:00",
-    "source": "BleepingComputer",
-    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
   },
   {
     "date": "2026-12-16T03:00:29+00:00",
