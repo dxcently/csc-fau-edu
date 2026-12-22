@@ -18,22 +18,28 @@
     "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
   },
   {
+    "date": "2026-12-21T23:05:56+00:00",
+    "source": "Krebs on Security",
+    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+    "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+  },
+  {
+    "date": "2026-12-21T18:00:16-05:00",
+    "source": "BleepingComputer",
+    "title": "Yazio data breach exposes personal data of 26.5 million users",
+    "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+  },
+  {
+    "date": "2026-12-21T16:02:55-05:00",
+    "source": "BleepingComputer",
+    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+    "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+  },
+  {
     "date": "2026-12-21T14:02:59-05:00",
     "source": "BleepingComputer",
     "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
-  },
-  {
-    "date": "2026-12-21T11:01:21-05:00",
-    "source": "BleepingComputer",
-    "title": "LastPass warns of new phishing attacks targeting master passwords",
-    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
-  },
-  {
-    "date": "2026-12-21T10:26:55-05:00",
-    "source": "BleepingComputer",
-    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-    "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
   },
   {
     "date": "2026-12-16T03:00:29+00:00",
@@ -46,11 +52,5 @@
     "source": "Krebs on Security",
     "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
     "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
-  },
-  {
-    "date": "2026-12-09T00:42:14+00:00",
-    "source": "Krebs on Security",
-    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
   }
 ]
