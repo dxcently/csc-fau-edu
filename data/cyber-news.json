@@ -1,39 +1,39 @@
 [
   {
-    "date": "2026-12-23T18:26:04+05:30",
+    "date": "2026-12-23T22:20:51+05:30",
     "source": "The Hacker News",
-    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-    "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
   },
   {
-    "date": "2026-12-23T17:46:48+05:30",
+    "date": "2026-12-23T21:39:00+05:30",
     "source": "The Hacker News",
-    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-    "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+    "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
   },
   {
-    "date": "2026-12-23T17:39:21+05:30",
+    "date": "2026-12-23T21:13:25+05:30",
     "source": "The Hacker News",
-    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+    "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
   },
   {
-    "date": "2026-12-23T08:54:39-05:00",
+    "date": "2026-12-23T15:19:22-05:00",
     "source": "BleepingComputer",
-    "title": "Game marketplace itch.io discloses data breach affecting early users",
-    "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+    "title": "Australian agencies pause online services over holidays to thwart hackers",
+    "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
   },
   {
-    "date": "2026-12-23T05:40:05-05:00",
+    "date": "2026-12-23T13:33:14-05:00",
     "source": "BleepingComputer",
-    "title": "Financial services giant Voya discloses data breach affecting advisors",
-    "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+    "title": "W3C resets all account passwords after hackers breach its systems",
+    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
   },
   {
-    "date": "2026-12-23T04:34:17-05:00",
+    "date": "2026-12-23T12:40:49-05:00",
     "source": "BleepingComputer",
-    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+    "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
   },
   {
     "date": "2026-12-21T23:05:56+00:00",
