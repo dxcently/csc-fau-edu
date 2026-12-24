@@ -1,39 +1,39 @@
 [
   {
-    "date": "2026-12-24T12:02:03+05:30",
+    "date": "2026-12-24T19:39:37+05:30",
     "source": "The Hacker News",
-    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
   },
   {
-    "date": "2026-12-24T11:18:28+05:30",
+    "date": "2026-12-24T19:36:20+05:30",
     "source": "The Hacker News",
-    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
   },
   {
-    "date": "2026-12-24T01:06:16+05:30",
+    "date": "2026-12-24T14:54:19+05:30",
     "source": "The Hacker News",
-    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
   },
   {
-    "date": "2026-12-23T15:56:29-05:00",
+    "date": "2026-12-24T09:00:43-05:00",
     "source": "BleepingComputer",
-    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-    "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
   },
   {
-    "date": "2026-12-23T15:19:22-05:00",
+    "date": "2026-12-24T08:02:50-05:00",
     "source": "BleepingComputer",
-    "title": "Australian agencies pause online services over holidays to thwart hackers",
-    "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
   },
   {
-    "date": "2026-12-23T13:33:14-05:00",
+    "date": "2026-12-24T05:50:25-05:00",
     "source": "BleepingComputer",
-    "title": "W3C resets all account passwords after hackers breach its systems",
-    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
   },
   {
     "date": "2026-12-21T23:05:56+00:00",
