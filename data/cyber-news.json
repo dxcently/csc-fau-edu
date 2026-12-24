@@ -1,21 +1,21 @@
 [
   {
+    "date": "2026-12-24T12:02:03+05:30",
+    "source": "The Hacker News",
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+  },
+  {
+    "date": "2026-12-24T11:18:28+05:30",
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+  },
+  {
     "date": "2026-12-24T01:06:16+05:30",
     "source": "The Hacker News",
     "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
     "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
-  },
-  {
-    "date": "2026-12-23T22:20:51+05:30",
-    "source": "The Hacker News",
-    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
-  },
-  {
-    "date": "2026-12-23T21:39:00+05:30",
-    "source": "The Hacker News",
-    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-    "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
   },
   {
     "date": "2026-12-23T15:56:29-05:00",
