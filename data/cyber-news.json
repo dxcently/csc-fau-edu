@@ -1,21 +1,27 @@
 [
   {
-    "date": "2026-12-25T15:31:01+05:30",
+    "date": "2026-12-25T23:58:52+05:30",
     "source": "The Hacker News",
-    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
   },
   {
-    "date": "2026-12-25T14:45:38+05:30",
+    "date": "2026-12-25T22:49:21+05:30",
     "source": "The Hacker News",
-    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
   },
   {
-    "date": "2026-12-25T12:23:34+05:30",
+    "date": "2026-12-25T21:23:47+05:30",
     "source": "The Hacker News",
-    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+  },
+  {
+    "date": "2026-12-25T10:21:32-05:00",
+    "source": "BleepingComputer",
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
   },
   {
     "date": "2026-12-24T15:35:45-05:00",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
     "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
-  },
-  {
-    "date": "2026-12-24T08:02:50-05:00",
-    "source": "BleepingComputer",
-    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
   },
   {
     "date": "2026-12-21T23:05:56+00:00",
