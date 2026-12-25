@@ -1,21 +1,21 @@
 [
   {
+    "date": "2026-12-25T15:31:01+05:30",
+    "source": "The Hacker News",
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+  },
+  {
+    "date": "2026-12-25T14:45:38+05:30",
+    "source": "The Hacker News",
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+  },
+  {
     "date": "2026-12-25T12:23:34+05:30",
     "source": "The Hacker News",
     "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
     "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
-  },
-  {
-    "date": "2026-12-25T11:39:38+05:30",
-    "source": "The Hacker News",
-    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
-  },
-  {
-    "date": "2026-12-25T11:16:28+05:30",
-    "source": "The Hacker News",
-    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
   },
   {
     "date": "2026-12-24T15:35:45-05:00",
