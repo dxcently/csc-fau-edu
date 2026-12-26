@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-26T03:40:54+05:30",
+    "source": "The Hacker News",
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+  },
+  {
     "date": "2026-12-25T23:58:52+05:30",
     "source": "The Hacker News",
     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -10,12 +16,6 @@
     "source": "The Hacker News",
     "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-  },
-  {
-    "date": "2026-12-25T21:23:47+05:30",
-    "source": "The Hacker News",
-    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
   },
   {
     "date": "2026-12-25T10:21:32-05:00",
