@@ -1,21 +1,27 @@
 [
   {
+    "date": "2026-12-26T14:17:44+05:30",
+    "source": "The Hacker News",
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+  },
+  {
     "date": "2026-12-26T12:16:11+05:30",
     "source": "The Hacker News",
     "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
     "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
   },
   {
+    "date": "2026-12-26T09:31:40-05:00",
+    "source": "BleepingComputer",
+    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
+  },
+  {
     "date": "2026-12-26T03:40:54+05:30",
     "source": "The Hacker News",
     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
     "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
-  },
-  {
-    "date": "2026-12-25T23:58:52+05:30",
-    "source": "The Hacker News",
-    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
   },
   {
     "date": "2026-12-25T10:21:32-05:00",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Singapore healthcare data breach impacts 1.1 million people",
     "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
-  },
-  {
-    "date": "2026-12-24T09:00:43-05:00",
-    "source": "BleepingComputer",
-    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
   },
   {
     "date": "2026-12-21T23:05:56+00:00",
