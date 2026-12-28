@@ -1,39 +1,39 @@
 [
   {
-    "date": "2026-12-28T11:16:55+05:30",
+    "date": "2026-12-28T22:30:39+05:30",
     "source": "The Hacker News",
-    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
   },
   {
-    "date": "2026-12-28T10:04:56+05:30",
+    "date": "2026-12-28T21:57:40+05:30",
     "source": "The Hacker News",
-    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
   },
   {
-    "date": "2026-12-28T09:46:20+05:30",
+    "date": "2026-12-28T21:39:24+05:30",
     "source": "The Hacker News",
-    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
   },
   {
-    "date": "2026-12-28T08:28:56-05:00",
+    "date": "2026-12-28T14:59:35-05:00",
     "source": "BleepingComputer",
-    "title": "Microsoft Teams now lets admins block custom file extensions",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
   },
   {
-    "date": "2026-12-28T07:23:41-05:00",
+    "date": "2026-12-28T10:45:22-05:00",
     "source": "BleepingComputer",
-    "title": "Academic publishing giant Springer Nature hit by cyberattack",
-    "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
   },
   {
-    "date": "2026-12-27T11:40:59-05:00",
+    "date": "2026-12-28T10:23:54-05:00",
     "source": "BleepingComputer",
-    "title": "Vodafone data breach exposes banking details of some UK customers",
-    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+    "title": "Anthropic removes Claude app system scanner after privacy backlash",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
   },
   {
     "date": "2026-12-21T23:05:56+00:00",
