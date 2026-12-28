@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-28T11:16:55+05:30",
+    "source": "The Hacker News",
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+  },
+  {
+    "date": "2026-12-28T10:04:56+05:30",
+    "source": "The Hacker News",
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+  },
+  {
+    "date": "2026-12-28T09:46:20+05:30",
+    "source": "The Hacker News",
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+  },
+  {
     "date": "2026-12-27T11:40:59-05:00",
     "source": "BleepingComputer",
     "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -12,28 +30,10 @@
     "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
   },
   {
-    "date": "2026-12-26T14:17:44+05:30",
-    "source": "The Hacker News",
-    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
-  },
-  {
-    "date": "2026-12-26T12:16:11+05:30",
-    "source": "The Hacker News",
-    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-    "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
-  },
-  {
     "date": "2026-12-26T11:49:38-05:00",
     "source": "BleepingComputer",
     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
-  },
-  {
-    "date": "2026-12-26T03:40:54+05:30",
-    "source": "The Hacker News",
-    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
   },
   {
     "date": "2026-12-21T23:05:56+00:00",
