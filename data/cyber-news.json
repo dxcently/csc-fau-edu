@@ -1,21 +1,27 @@
 [
   {
-    "date": "2026-12-28T22:30:39+05:30",
+    "date": "2026-12-29T13:20:25+05:30",
     "source": "The Hacker News",
-    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
   },
   {
-    "date": "2026-12-28T21:57:40+05:30",
+    "date": "2026-12-29T09:48:04+05:30",
     "source": "The Hacker News",
-    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-    "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
   },
   {
-    "date": "2026-12-28T21:39:24+05:30",
+    "date": "2026-12-29T09:37:44+05:30",
     "source": "The Hacker News",
-    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+  },
+  {
+    "date": "2026-12-29T03:14:58-05:00",
+    "source": "BleepingComputer",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
   },
   {
     "date": "2026-12-28T17:51:08-05:00",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Blackboard confirms security breach behind global LMS outage",
     "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
-  },
-  {
-    "date": "2026-12-28T14:59:35-05:00",
-    "source": "BleepingComputer",
-    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
   },
   {
     "date": "2026-12-21T23:05:56+00:00",
