@@ -1,39 +1,39 @@
 [
   {
-    "date": "2026-12-29T18:16:39+05:30",
+    "date": "2026-12-29T21:41:48+05:30",
     "source": "The Hacker News",
-    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-    "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
   },
   {
-    "date": "2026-12-29T18:01:15+05:30",
+    "date": "2026-12-29T21:41:45+05:30",
     "source": "The Hacker News",
-    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-    "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+    "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
   },
   {
-    "date": "2026-12-29T17:45:11+05:30",
+    "date": "2026-12-29T21:37:53+05:30",
     "source": "The Hacker News",
-    "title": "A Defensive Framework to Mitigate Agentic Attacks",
-    "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
+    "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+    "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
   },
   {
-    "date": "2026-12-29T07:28:42-05:00",
+    "date": "2026-12-29T15:36:45-05:00",
     "source": "BleepingComputer",
-    "title": "Red Hat takes Ansible Galaxy offline following security breach",
-    "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
   },
   {
-    "date": "2026-12-29T05:56:50-05:00",
+    "date": "2026-12-29T14:17:32-05:00",
     "source": "BleepingComputer",
-    "title": "Microsoft Defender fails to block malicious sites on iPhones",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
   },
   {
-    "date": "2026-12-29T04:16:32-05:00",
+    "date": "2026-12-29T11:32:43-05:00",
     "source": "BleepingComputer",
-    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+    "title": "Wyoming declares state of emergency after flood of cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
   },
   {
     "date": "2026-12-21T23:05:56+00:00",
