@@ -1,39 +1,39 @@
 [
   {
-    "date": "2026-12-29T13:20:25+05:30",
+    "date": "2026-12-29T18:16:39+05:30",
     "source": "The Hacker News",
-    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
   },
   {
-    "date": "2026-12-29T09:48:04+05:30",
+    "date": "2026-12-29T18:01:15+05:30",
     "source": "The Hacker News",
-    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
   },
   {
-    "date": "2026-12-29T09:37:44+05:30",
+    "date": "2026-12-29T17:45:11+05:30",
     "source": "The Hacker News",
-    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-    "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+    "title": "A Defensive Framework to Mitigate Agentic Attacks",
+    "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
   },
   {
-    "date": "2026-12-29T03:14:58-05:00",
+    "date": "2026-12-29T07:28:42-05:00",
     "source": "BleepingComputer",
-    "title": "Citrix discloses breach, urges customers to rotate credentials",
-    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    "title": "Red Hat takes Ansible Galaxy offline following security breach",
+    "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
   },
   {
-    "date": "2026-12-28T17:51:08-05:00",
+    "date": "2026-12-29T05:56:50-05:00",
     "source": "BleepingComputer",
-    "title": "Japan suspends some online services after My Number Portal breach",
-    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+    "title": "Microsoft Defender fails to block malicious sites on iPhones",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
   },
   {
-    "date": "2026-12-28T16:37:41-05:00",
+    "date": "2026-12-29T04:16:32-05:00",
     "source": "BleepingComputer",
-    "title": "Blackboard confirms security breach behind global LMS outage",
-    "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
   },
   {
     "date": "2026-12-21T23:05:56+00:00",
