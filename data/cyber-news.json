@@ -1,27 +1,33 @@
 [
   {
+    "date": "2026-12-30T13:27:59+05:30",
+    "source": "The Hacker News",
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+  },
+  {
+    "date": "2026-12-30T10:48:45+05:30",
+    "source": "The Hacker News",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+  },
+  {
+    "date": "2026-12-30T08:08:42+05:30",
+    "source": "The Hacker News",
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+  },
+  {
+    "date": "2026-12-30T03:14:11-05:00",
+    "source": "BleepingComputer",
+    "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+    "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+  },
+  {
     "date": "2026-12-29T23:17:21+00:00",
     "source": "Krebs on Security",
     "title": "Happy 17th Birthday to KrebsOnSecurity.com",
     "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
-  },
-  {
-    "date": "2026-12-29T21:41:48+05:30",
-    "source": "The Hacker News",
-    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
-  },
-  {
-    "date": "2026-12-29T21:41:45+05:30",
-    "source": "The Hacker News",
-    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-    "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
-  },
-  {
-    "date": "2026-12-29T21:37:53+05:30",
-    "source": "The Hacker News",
-    "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-    "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
   },
   {
     "date": "2026-12-29T15:36:45-05:00",
@@ -34,12 +40,6 @@
     "source": "BleepingComputer",
     "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
-  },
-  {
-    "date": "2026-12-29T11:32:43-05:00",
-    "source": "BleepingComputer",
-    "title": "Wyoming declares state of emergency after flood of cyberattacks",
-    "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
   },
   {
     "date": "2026-12-21T23:05:56+00:00",
