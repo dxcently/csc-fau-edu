@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-29T23:17:21+00:00",
+    "source": "Krebs on Security",
+    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+  },
+  {
     "date": "2026-12-29T21:41:48+05:30",
     "source": "The Hacker News",
     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -46,11 +52,5 @@
     "source": "Krebs on Security",
     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
     "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
-  },
-  {
-    "date": "2026-12-11T13:07:34+00:00",
-    "source": "Krebs on Security",
-    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-    "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
   }
 ]
