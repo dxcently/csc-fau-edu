@@ -1,26 +1,26 @@
 [
   {
-    "date": "2026-12-31T07:47:50+05:30",
+    "date": "2026-12-31T17:24:01+05:30",
     "source": "The Hacker News",
-    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-    "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
   },
   {
-    "date": "2026-12-31T06:48:44+05:30",
+    "date": "2026-12-31T14:21:31+05:30",
     "source": "The Hacker News",
-    "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-    "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
   },
   {
-    "date": "2026-12-31T06:44:13+05:30",
+    "date": "2026-12-31T14:18:35+05:30",
     "source": "The Hacker News",
-    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-    "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
   },
   {
     "date": "2026-12-31T03:15:23-05:00",
     "source": "BleepingComputer",
-    "title": "Vim flaw lets a crafted text file run commands when opened",
+    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
     "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
   },
   {
