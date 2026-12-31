@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-31T20:47:26+05:30",
+    "source": "The Hacker News",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+  },
+  {
     "date": "2026-12-31T17:24:01+05:30",
     "source": "The Hacker News",
     "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -12,28 +18,22 @@
     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
   },
   {
-    "date": "2026-12-31T14:18:35+05:30",
-    "source": "The Hacker News",
-    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    "date": "2026-12-31T11:14:11-05:00",
+    "source": "BleepingComputer",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
   },
   {
-    "date": "2026-12-31T03:15:23-05:00",
+    "date": "2026-12-31T10:49:47-05:00",
     "source": "BleepingComputer",
-    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
   },
   {
-    "date": "2026-12-30T17:47:28-05:00",
+    "date": "2026-12-31T09:45:30-05:00",
     "source": "BleepingComputer",
-    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
-  },
-  {
-    "date": "2026-12-30T11:31:42-05:00",
-    "source": "BleepingComputer",
-    "title": "Princess Cruises phishing emails use real customer booking data",
-    "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
   },
   {
     "date": "2026-12-29T23:17:21+00:00",
