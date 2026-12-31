@@ -18,6 +18,12 @@
     "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
   },
   {
+    "date": "2026-12-31T03:15:23-05:00",
+    "source": "BleepingComputer",
+    "title": "Vim flaw lets a crafted text file run commands when opened",
+    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+  },
+  {
     "date": "2026-12-30T17:47:28-05:00",
     "source": "BleepingComputer",
     "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -28,12 +34,6 @@
     "source": "BleepingComputer",
     "title": "Princess Cruises phishing emails use real customer booking data",
     "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
-  },
-  {
-    "date": "2026-12-30T10:26:18-05:00",
-    "source": "BleepingComputer",
-    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-    "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
   },
   {
     "date": "2026-12-29T23:17:21+00:00",
