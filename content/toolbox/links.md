@@ -21,7 +21,7 @@ target you do not own or have written permission to touch.
 - **[TryHackMe](https://tryhackme.com)** — guided rooms with a walkthrough built in. Best first stop if you are new.
 - **[Hack The Box](https://www.hackthebox.com)** — boxes with no hand-holding. Go here once TryHackMe stops feeling hard.
 - **[OverTheWire](https://overthewire.org)** — wargames over SSH, starting with Bandit. The best place to get comfortable in a Linux terminal.
-- **[picoCTF](https://picoctf.org)** — beginner CTF challenges, always open, not just during the yearly competition.
+- **[CyLab Security Academy](https://cylabacademy.org)** — the new home of picoCTF. Beginner CTF challenges, always open, not just during the yearly competition.
 - **[Root-Me](https://www.root-me.org)** — hundreds of self-contained challenges. Good for drilling one category at a time.
 - **[VulnHub](https://www.vulnhub.com)** — downloadable vulnerable VMs you run yourself, no time limit, no internet needed.
 - **[PortSwigger Web Security Academy](https://portswigger.net/web-security)** — free, structured web app labs, one vulnerability class at a time. The best single resource for web security.
@@ -105,6 +105,7 @@ AD runs most corporate networks. Practicing only on Linux boxes means missing ha
 - **[dCode](https://www.dcode.fr)** — a huge collection of classical cipher solvers. Use to identify or break a cipher fast; read up separately on how it actually works.
 - **[RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool)** — automates common RSA attacks against CTF-style challenges. Try before hand-rolling your own.
 - **[CyberChef](https://gchq.github.io/CyberChef/)** — see Reference above. Also handles most encoding-layer crypto (base64-in-hex-in-rot13) with no code.
+- **[Encode-Decode](https://encode-decode.com/ctf-tools/)** — browser tools for CTF strings, hashes, and tokens, sorted by what you have. The chain decoder removes stacked encodings and shows each step. Use it when you do not know which encoding you are looking at.
 
 ## Staying Current
 
