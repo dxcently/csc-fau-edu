@@ -1,21 +1,21 @@
 [
   {
-    "date": "2027-01-01T07:33:26+05:30",
+    "date": "2027-01-01T12:32:29+05:30",
     "source": "The Hacker News",
-    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-    "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
   },
   {
-    "date": "2026-12-31T20:47:26+05:30",
+    "date": "2027-01-01T12:24:38+05:30",
     "source": "The Hacker News",
-    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
   },
   {
-    "date": "2026-12-31T17:24:01+05:30",
+    "date": "2027-01-01T11:17:13+05:30",
     "source": "The Hacker News",
-    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-    "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
   },
   {
     "date": "2026-12-31T15:56:54-05:00",
